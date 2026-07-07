@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Session output and private practice videos
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# Whisper model cache
+.models/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
