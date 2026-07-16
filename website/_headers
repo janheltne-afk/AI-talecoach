@@ -1,0 +1,30 @@
+# =========================================================
+# Sikkerhetsheadere for Cloudflare Pages (og Netlify)
+# Filen leses automatisk når nettsiden hostes på Cloudflare
+# Pages. På vanlig webhotell (f.eks. Domeneshop) brukes i
+# stedet .htaccess-filen – se den for samme oppsett.
+# =========================================================
+
+/*
+  # Hindrer at siden lastes i iframe på andre domener (clickjacking)
+  X-Frame-Options: DENY
+  # Hindrer at nettleseren gjetter filtyper
+  X-Content-Type-Options: nosniff
+  # Sender kun domenet (ikke hele URL-en) som referrer til andre nettsteder
+  Referrer-Policy: strict-origin-when-cross-origin
+  # Skrur av nettleser-funksjoner siden ikke trenger
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  # Begrenser hvor innhold kan lastes fra.
+  # 'unsafe-inline' for style trengs pga. noen få inline-stiler;
+  # Google Fonts trengs for skrifttypene.
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self' https://formspree.io; frame-ancestors 'none'
+
+# Lang mellomlagring for statiske ressurser
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/css/*
+  Cache-Control: public, max-age=86400
+
+/js/*
+  Cache-Control: public, max-age=86400

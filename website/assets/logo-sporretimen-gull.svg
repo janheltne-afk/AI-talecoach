@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" role="img" aria-label="Spørretimen">
+  <!-- PLASSHOLDER-LOGO: bytt ut denne filen med den ekte logofilen
+       (behold filnavnet, så trenger ingen HTML å endres) -->
+  <g fill="none" stroke="#c8a45d" stroke-width="3">
+    <circle cx="48" cy="48" r="34"/>
+  </g>
+  <text x="48" y="63" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#c8a45d">?</text>
+  <text x="104" y="62" font-family="Georgia, 'Times New Roman', serif" font-size="40" letter-spacing="7" fill="#c8a45d">SPØRRETIMEN</text>
+</svg>

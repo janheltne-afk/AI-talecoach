@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – Spørretimen</title>
+  <meta name="description" content="Kontakt podcasten Spørretimen på hei@sporretimen.no – for gjesteforslag, samarbeid, presse eller andre henvendelser.">
+  <link rel="canonical" href="https://sporretimen.no/kontakt.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Spørretimen">
+  <meta property="og:locale" content="nb_NO">
+  <meta property="og:title" content="Kontakt – Spørretimen">
+  <meta property="og:description" content="Kontakt podcasten Spørretimen – for gjesteforslag, samarbeid eller andre henvendelser.">
+  <meta property="og:url" content="https://sporretimen.no/kontakt.html">
+  <meta property="og:image" content="https://sporretimen.no/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kontakt – Spørretimen">
+  <meta name="twitter:description" content="Kontakt podcasten Spørretimen – for gjesteforslag, samarbeid eller andre henvendelser.">
+  <meta name="twitter:image" content="https://sporretimen.no/assets/og-image.png">
+
+  <!-- Ikoner -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Fonter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold">Hopp til innhold</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="Spørretimen – til forsiden">
+        <img src="assets/logo-sporretimen-gull.svg" alt="Spørretimen" width="233" height="40">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="hovedmeny" aria-label="Åpne meny">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="hovedmeny" aria-label="Hovedmeny">
+        <ul>
+          <li><a href="index.html">Hjem</a></li>
+          <li><a href="om-podcasten.html">Om podcasten</a></li>
+          <li><a href="programlederen.html">Programlederen</a></li>
+          <li><a href="episoder.html">Episoder</a></li>
+          <li><a href="spaltene.html">Spaltene</a></li>
+          <li><a href="gjester.html">Gjester</a></li>
+          <li><a href="annonsering.html">Samarbeid</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="innhold">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Kontakt</span>
+        <h1>Ta kontakt</h1>
+        <p class="lead">Gjesteforslag, samarbeid, presse eller bare noen fine ord – vi leser alt.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+
+        <div>
+          <span class="eyebrow">Gjesteforslag</span>
+          <h2>Foreslå en gjest</h2>
+          <div class="divider" aria-hidden="true"><span></span></div>
+          <p class="lead">
+            Kjenner du noen med en historie eller et fag som fortjener en time?
+            Eller er det deg selv? Fyll ut skjemaet – det åpner en ferdig utfylt
+            e-post i ditt eget e-postprogram.
+          </p>
+
+          <!-- =====================================================
+               SKJEMA-OPPSETT
+               Standard: skjemaet bygger en mailto-lenke via js/main.js.
+
+               VIL DU HELLER BRUKE FORMSPREE (anbefalt på sikt)?
+               1. Opprett gratis skjema på https://formspree.io
+               2. Bytt <form>-linjen under til:
+                  <form id="gjesteforslag-skjema"
+                        action="https://formspree.io/f/DIN_SKJEMA_ID"
+                        method="POST">
+               3. Fjern id="gjesteforslag-skjema" (så mailto-skriptet
+                  ikke overstyrer innsendingen), eller fjern
+                  skjema-blokken i js/main.js.
+               ===================================================== -->
+          <form class="form" id="gjesteforslag-skjema">
+            <div>
+              <label for="navn">Ditt navn</label>
+              <input type="text" id="navn" name="navn" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="epost">Din e-post</label>
+              <input type="email" id="epost" name="epost" autocomplete="email" required>
+            </div>
+            <div>
+              <label for="forslag">Hvem eller hva foreslår du?</label>
+              <input type="text" id="forslag" name="forslag" placeholder="Navn, tema eller begge deler" required>
+            </div>
+            <div>
+              <label for="hvorfor">Hvorfor passer dette i Spørretimen?</label>
+              <textarea id="hvorfor" name="hvorfor" placeholder="Fortell kort om historien, faget eller erfaringen" required></textarea>
+            </div>
+            <div>
+              <button type="submit" class="btn btn-primary">Send forslag</button>
+            </div>
+            <p class="form-note">
+              Knappen åpner e-postprogrammet ditt med et ferdig utfylt utkast til
+              <span data-epost-tekst>hei@sporretimen.no</span>. Ingenting lagres på denne nettsiden.
+            </p>
+          </form>
+        </div>
+
+        <div>
+          <span class="eyebrow">Direkte</span>
+          <h2>Kontaktinfo</h2>
+          <div class="divider" aria-hidden="true"><span></span></div>
+          <div class="card">
+            <h3>E-post</h3>
+            <p>
+              <a data-platform="epost" href="#"><strong data-epost-tekst>hei@sporretimen.no</strong></a>
+            </p>
+            <p>Vi svarer så raskt vi kan – som regel innen få dager.</p>
+          </div>
+          <div class="card" style="margin-top: 1.5rem;">
+            <h3>Sosiale medier</h3>
+            <p>Send gjerne melding der du finner oss:</p>
+            <ul class="topic-list">
+              <li><a data-platform="instagram" href="#">Instagram</a></li>
+              <li><a data-platform="tiktok" href="#">TikTok</a></li>
+              <li><a data-platform="youtube" href="#">YouTube</a></li>
+            </ul>
+          </div>
+          <div class="card" style="margin-top: 1.5rem;">
+            <h3>Samarbeid og annonsering</h3>
+            <p>Er du på jakt etter en samarbeidspartner? Les mer på siden om <a href="annonsering.html">annonsering og samarbeid</a>.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo-sporretimen-gull.svg" alt="Spørretimen" width="198" height="34">
+          <p>En podcast om folk, erfaringer og spørsmålene som faktisk er verdt å stille. Med Jan Sindre Heltne.</p>
+        </div>
+        <div>
+          <h4>Sider</h4>
+          <ul>
+            <li><a href="om-podcasten.html">Om podcasten</a></li>
+            <li><a href="programlederen.html">Programlederen</a></li>
+            <li><a href="episoder.html">Episoder</a></li>
+            <li><a href="spaltene.html">Spaltene</a></li>
+            <li><a href="gjester.html">Gjester</a></li>
+            <li><a href="annonsering.html">Annonsering og samarbeid</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Følg Spørretimen</h4>
+          <ul>
+            <li><a data-platform="spotify" href="#">Spotify</a></li>
+            <li><a data-platform="youtube" href="#">YouTube</a></li>
+            <li><a data-platform="instagram" href="#">Instagram</a></li>
+            <li><a data-platform="tiktok" href="#">TikTok</a></li>
+            <li><a data-platform="epost" href="#"><span data-epost-tekst>hei@sporretimen.no</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Spørretimen. Alle rettigheter forbeholdt.</span>
+        <span><a href="kontakt.html">Kontakt</a> · <a href="personvern.html">Personvern</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
