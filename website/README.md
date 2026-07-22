@@ -64,23 +64,37 @@ website/
 Domenet blir værende hos Domeneshop; du peker bare DNS mot Vercel. Ingen
 viderekobling – kun DNS-pekere.
 
+> **Viktig:** Repoet inneholder to prosjekter – Python-appen i roten og denne
+> nettsiden i `website/`. `vercel.json` i repo-roten sier ifra til Vercel at den
+> skal hoppe over bygging og servere `website/` som statiske filer. Da trengs
+> **ingen** endring av Root Directory. Men nettsiden ligger på sin egen branch,
+> så du må peke Vercel dit (punkt 2 under).
+
 1. **Koble repoet:** Logg inn på [vercel.com](https://vercel.com), velg
    *Add New → Project* og importer dette GitHub-repoet.
-2. **Sett Root Directory til `website`** i importsteget (siden nettsiden ligger
-   i denne undermappen). Framework Preset: *Other*. Build Command og Output
-   Directory står tomme – dette er en ren statisk side uten byggetrinn.
-3. **Deploy.** Sikkerhetsheaderne settes automatisk fra `vercel.json`, og
-   Vercel utsteder SSL-sertifikat for deg.
-4. **Koble domenet:** I Vercel under *Settings → Domains*, legg til
+2. **Sett Production Branch til nettsidens branch:** Under *Settings → Git →
+   Production Branch*, velg `claude/sporretimen-website-vm865u` og lagre.
+   (Repoets default-branch er Python-prosjektet og har ikke nettsiden – derfor
+   må dette settes, ellers bygger Vercel feil branch.)
+3. **La Root Directory stå tom** (repo-roten). `vercel.json` i roten styrer
+   resten. Framework Preset: *Other*.
+4. **Redeploy:** Under *Deployments*, kjør en ny deploy fra nettsidens branch
+   uten build-cache. Sikkerhetsheaderne settes fra `vercel.json`, og Vercel
+   utsteder SSL-sertifikat automatisk.
+5. **Koble domenet:** I Vercel under *Settings → Domains*, legg til
    `sporretimen.no` og `www.sporretimen.no`. Vercel viser hvilke DNS-poster du
    trenger (som regel en A-record for rot-domenet og en CNAME for `www`).
-5. **Sett DNS hos Domeneshop:** Logg inn på Domeneshop → DNS-innstillinger for
+6. **Sett DNS hos Domeneshop:** Logg inn på Domeneshop → DNS-innstillinger for
    `sporretimen.no`, og lim inn pekerne Vercel oppga. Vent til DNS har spredt
    seg (fra minutter til et par timer).
 
-Videre publisering skjer automatisk: hver push til branchen bygger og
-publiserer siden på nytt. `CNAME`-fila brukes ikke av Vercel (den er kun for
-GitHub Pages) og kan trygt ligge.
+Videre publisering skjer automatisk: hver push til nettsidens branch bygger og
+publiserer på nytt. `CNAME`-fila brukes ikke av Vercel (den er kun for GitHub
+Pages) og kan trygt ligge.
+
+> Alternativt kan du sette Root Directory = `website` i Vercel. Da brukes
+> `website/vercel.json` i stedet, med samme headere. Begge oppsett virker –
+> velg det ene.
 
 ### Alternative verter
 
