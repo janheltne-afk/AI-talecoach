@@ -1,50 +1,42 @@
-# =========================================================
-# .htaccess for vanlig webhotell (Apache), f.eks. Domeneshop
-# Samme sikkerhetsoppsett som i _headers (Cloudflare Pages).
-# Last opp denne filen sammen med resten av nettsiden.
-# =========================================================
+# GENERERT AV site/build.js – endre site/data/vert.js
 
-# ---------- Sikkerhetsheadere ----------
 <IfModule mod_headers.c>
-  # Hindrer at siden lastes i iframe på andre domener (clickjacking)
   Header always set X-Frame-Options "DENY"
-  # Hindrer at nettleseren gjetter filtyper
   Header always set X-Content-Type-Options "nosniff"
-  # Sender kun domenet (ikke hele URL-en) som referrer til andre nettsteder
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  # Skrur av nettleser-funksjoner siden ikke trenger
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), interest-cohort=()"
-  # Begrenser hvor innhold kan lastes fra (tillater Google Fonts)
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; base-uri 'self'; form-action 'self' https://formspree.io; frame-ancestors 'none'"
-
-  # HSTS – slå PÅ først når HTTPS er bekreftet å virke på domenet:
-  # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com; media-src 'self'; connect-src 'self' https://formspree.io; frame-src https://www.youtube-nocookie.com https://open.spotify.com; base-uri 'self'; form-action 'self' https://formspree.io; frame-ancestors 'none'"
 </IfModule>
 
-# ---------- Tving HTTPS ----------
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  # Tving HTTPS
   RewriteCond %{HTTPS} !=on
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 </IfModule>
 
-# ---------- Egendefinert 404-side ----------
+# Omdirigeringer fra den gamle strukturen
+Redirect 301 /index.html /
+Redirect 301 /om-podcasten.html /om/
+Redirect 301 /programlederen.html /jan-sindre-heltne/
+Redirect 301 /episoder.html /samtaler/
+Redirect 301 /okonomiserien.html /temaer/okonomi/
+Redirect 301 /spaltene.html /spaltene/
+Redirect 301 /gjester.html /gjester/
+Redirect 301 /annonsering.html /samarbeid/
+Redirect 301 /kontakt.html /kontakt/
+Redirect 301 /personvern.html /personvern/
+Redirect 301 /okonomi /temaer/okonomi/
+Redirect 301 /forklart/okonomi /temaer/okonomi/
+Redirect 301 /om-podcasten /om/
+Redirect 301 /episoder /samtaler/
+
 ErrorDocument 404 /404.html
 
-# ---------- Mellomlagring ----------
-<IfModule mod_expires.c>
-  ExpiresActive On
-  ExpiresByType image/svg+xml "access plus 7 days"
-  ExpiresByType image/png "access plus 7 days"
-  ExpiresByType image/jpeg "access plus 7 days"
-  ExpiresByType text/css "access plus 1 day"
-  ExpiresByType application/javascript "access plus 1 day"
-</IfModule>
-
-# ---------- Komprimering ----------
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/json
 </IfModule>
 
-# ---------- Riktig tegnsett ----------
 AddDefaultCharset UTF-8

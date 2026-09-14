@@ -3,58 +3,124 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Spørretimen – podcast med Jan Sindre Heltne</title>
-  <meta name="description" content="Spørretimen er en norsk podcast om folk, erfaringer og spørsmålene som faktisk er verdt å stille. Med Jan Sindre Heltne – samtaler om arbeidsliv, økonomi, teknologi, helse og personlige historier.">
+  <title>Spørretimen</title>
+  <meta name="description" content="Spørretimen utforsker mennesker, ideer og temaer det er verdt å forstå bedre. Gjennom lange samtaler og korte, kildebaserte forklaringer gjør vi kompliserte ting lettere å forstå.">
   <link rel="canonical" href="https://sporretimen.no/">
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Spørretimen">
   <meta property="og:locale" content="nb_NO">
-  <meta property="og:title" content="Spørretimen – podcast med Jan Sindre Heltne">
-  <meta property="og:description" content="En podcast om folk, erfaringer og spørsmålene som faktisk er verdt å stille.">
+  <meta property="og:title" content="Spørretimen">
+  <meta property="og:description" content="Spørretimen utforsker mennesker, ideer og temaer det er verdt å forstå bedre. Gjennom lange samtaler og korte, kildebaserte forklaringer gjør vi kompliserte ting lettere å forstå.">
   <meta property="og:url" content="https://sporretimen.no/">
   <meta property="og:image" content="https://sporretimen.no/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-
-  <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Spørretimen – podcast med Jan Sindre Heltne">
-  <meta name="twitter:description" content="En podcast om folk, erfaringer og spørsmålene som faktisk er verdt å stille.">
+  <meta name="twitter:title" content="Spørretimen">
+  <meta name="twitter:description" content="Spørretimen utforsker mennesker, ideer og temaer det er verdt å forstå bedre. Gjennom lange samtaler og korte, kildebaserte forklaringer gjør vi kompliserte ting lettere å forstå.">
   <meta name="twitter:image" content="https://sporretimen.no/assets/og-image.png">
 
-  <!-- Ikoner -->
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 
-  <!-- Fonter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
 
-  <link rel="stylesheet" href="css/style.css">
-
-  <!-- Strukturerte data: hjelper Google å vise podcasten riktig i søk -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "PodcastSeries",
-    "name": "Spørretimen",
-    "url": "https://sporretimen.no/",
-    "image": "https://sporretimen.no/assets/og-image.png",
-    "inLanguage": "nb-NO",
-    "description": "En norsk podcast om folk, erfaringer og spørsmålene som faktisk er verdt å stille. Samtaler om arbeidsliv, økonomi, teknologi, helse, friluftsliv og personlige historier.",
-    "author": {
-      "@type": "Person",
-      "name": "Jan Sindre Heltne"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sporretimen.no/#organisasjon",
+      "name": "Spørretimen",
+      "url": "https://sporretimen.no/",
+      "description": "Spørretimen utforsker mennesker, ideer og temaer det er verdt å forstå bedre. Gjennom lange samtaler og korte, kildebaserte forklaringer gjør vi kompliserte ting lettere å forstå.",
+      "logo": "https://sporretimen.no/assets/logo-sporretimen-gull.svg",
+      "email": "hei@sporretimen.no",
+      "founder": {
+        "@id": "https://sporretimen.no/jan-sindre-heltne/#person"
+      },
+      "sameAs": [
+        "https://open.spotify.com/",
+        "https://www.youtube.com/",
+        "https://www.instagram.com/",
+        "https://www.tiktok.com/"
+      ]
     },
-    "publisher": {
-      "@type": "Person",
-      "name": "Jan Sindre Heltne"
+    {
+      "@type": "WebSite",
+      "@id": "https://sporretimen.no/#nettsted",
+      "url": "https://sporretimen.no/",
+      "name": "Spørretimen",
+      "inLanguage": "nb-NO",
+      "publisher": {
+        "@id": "https://sporretimen.no/#organisasjon"
+      }
+    },
+    {
+      "@type": "PodcastSeries",
+      "@id": "https://sporretimen.no/#podcast",
+      "name": "Spørretimen",
+      "url": "https://sporretimen.no/",
+      "description": "Spørretimen utforsker mennesker, ideer og temaer det er verdt å forstå bedre. Gjennom lange samtaler og korte, kildebaserte forklaringer gjør vi kompliserte ting lettere å forstå.",
+      "inLanguage": "nb-NO",
+      "image": "https://sporretimen.no/assets/og-image.png",
+      "author": {
+        "@id": "https://sporretimen.no/jan-sindre-heltne/#person"
+      },
+      "publisher": {
+        "@id": "https://sporretimen.no/#organisasjon"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://sporretimen.no/#forside",
+      "url": "https://sporretimen.no/",
+      "name": "Spørretimen",
+      "description": "Spørretimen utforsker mennesker, ideer og temaer det er verdt å forstå bedre. Gjennom lange samtaler og korte, kildebaserte forklaringer gjør vi kompliserte ting lettere å forstå.",
+      "isPartOf": {
+        "@id": "https://sporretimen.no/#nettsted"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Økonomi",
+          "url": "https://sporretimen.no/temaer/okonomi/"
+        },
+        {
+          "@type": "Thing",
+          "name": "Teknologi & AI",
+          "url": "https://sporretimen.no/temaer/teknologi-og-ai/"
+        },
+        {
+          "@type": "Thing",
+          "name": "Psykologi & beslutninger",
+          "url": "https://sporretimen.no/temaer/psykologi-og-beslutninger/"
+        },
+        {
+          "@type": "Thing",
+          "name": "Læring",
+          "url": "https://sporretimen.no/temaer/laering/"
+        },
+        {
+          "@type": "Thing",
+          "name": "Arbeidsliv & næringsliv",
+          "url": "https://sporretimen.no/temaer/arbeidsliv-og-naeringsliv/"
+        },
+        {
+          "@type": "Thing",
+          "name": "Samfunn",
+          "url": "https://sporretimen.no/temaer/samfunn/"
+        }
+      ]
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>
@@ -62,247 +128,771 @@
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html" aria-label="Spørretimen – til forsiden">
-        <img src="assets/logo-sporretimen-gull.svg" alt="Spørretimen" width="233" height="40">
+      <a class="brand" href="/" aria-label="Spørretimen – til forsiden">
+        <img src="/assets/logo-sporretimen-gull.svg" alt="Spørretimen" width="233" height="40">
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="hovedmeny" aria-label="Åpne meny">
         <span></span><span></span><span></span>
       </button>
       <nav class="site-nav" id="hovedmeny" aria-label="Hovedmeny">
         <ul>
-          <li><a href="index.html" aria-current="page">Hjem</a></li>
-          <li><a href="om-podcasten.html">Om podcasten</a></li>
-          <li><a href="programlederen.html">Programleder</a></li>
-          <li><a href="episoder.html">Episoder</a></li>
-          <li><a href="okonomiserien.html">Økonomiserien</a></li>
-          <li><a href="spaltene.html">Spaltene</a></li>
-          <li><a href="gjester.html">Gjester</a></li>
-          <li><a href="annonsering.html">Samarbeid</a></li>
-          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="/samtaler/">Samtaler</a></li>
+          <li><a href="/forklart/">Forklart</a></li>
+          <li><a href="/temaer/">Temaer</a></li>
+          <li><a href="/gjester/">Gjester</a></li>
+          <li><a href="/foredrag/">Foredrag</a></li>
+          <li><a href="/om/">Om</a></li>
+          <li class="nav-sok"><a href="/sok/" aria-label="Søk">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span class="nav-sok-tekst">Søk</span>
+          </a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="innhold">
-
-    <!-- HERO -->
     <section class="hero">
       <div class="container">
-        <img class="hero-logo" src="assets/logo-sporretimen-gull.svg" alt="Spørretimen" width="560" height="96">
-        <p class="tagline">En podcast om folk, erfaringer og spørsmålene som faktisk er verdt å stille.</p>
-        <p class="intro">
-          Hver uke inviterer Jan Sindre Heltne gjester fra hele bredden av norsk samfunns- og
-          arbeidsliv til ærlige, nysgjerrige samtaler – om det de kan, det de har opplevd,
-          og det vi andre lurer på.
-        </p>
+        <img class="hero-logo" src="/assets/logo-sporretimen-gull.svg" alt="Spørretimen" width="560" height="96">
+        <h1 class="hero-tittel">Gode spørsmål. Interessante mennesker. Nye perspektiver.</h1>
+        <p class="intro">Spørretimen utforsker mennesker, ideer og temaer det er verdt å forstå bedre. Gjennom lange samtaler og korte, kildebaserte forklaringer gjør vi kompliserte ting lettere å forstå.</p>
         <div class="platform-buttons">
-          <a class="btn btn-primary" data-platform="spotify" href="#">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.5 17.3a.75.75 0 0 1-1.03.25c-2.82-1.72-6.36-2.11-10.54-1.16a.75.75 0 1 1-.33-1.46c4.56-1.04 8.48-.59 11.64 1.34.36.22.47.68.26 1.03zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.22-1.98-8.14-2.56-11.95-1.4a.94.94 0 1 1-.55-1.79c4.36-1.32 9.78-.68 13.48 1.6.44.27.58.84.31 1.28zm.13-3.4C15.24 8.33 8.88 8.12 5.19 9.24a1.13 1.13 0 1 1-.65-2.15c4.24-1.29 11.28-1.04 15.72 1.6a1.13 1.13 0 0 1-1.16 1.94z"/></svg>
-            Hør på Spotify
-          </a>
-          <a class="btn btn-ghost" data-platform="youtube" href="#">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.12-2.13C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.52A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.12 2.13c1.87.52 9.38.52 9.38.52s7.5 0 9.38-.52a3 3 0 0 0 2.12-2.13A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg>
-            Se på YouTube
-          </a>
-          <a class="btn btn-ghost" data-platform="instagram" href="#">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
-            Instagram
-          </a>
-          <a class="btn btn-ghost" data-platform="tiktok" href="#">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
-            TikTok
-          </a>
+          <a class="btn btn-primary" href="/forklart/hva-er-bitcoin/">Se siste episode</a>
+          <a class="btn btn-ghost" href="/forklart/">Utforsk Forklart</a>
         </div>
       </div>
     </section>
 
-    <!-- SISTE EPISODER -->
-    <section class="section section-alt" aria-labelledby="episoder-tittel">
+    <section class="section section-alt" aria-labelledby="nyeste-tittel">
       <div class="container">
         <div class="section-head center">
-          <span class="eyebrow">Lytt nå</span>
-          <h2 id="episoder-tittel">Siste og kommende episoder</h2>
-          <div class="divider" aria-hidden="true"><span></span></div>
-          <p class="lead">Nye samtaler hver uke – om alt fra arbeidsliv, økonomi og teknologi til friluftsliv og personlige historier. På de kommende episodene kan du stemme fram dem du vil høre først.</p>
+  <span class="eyebrow">Nyeste</span>
+  <h2 id="nyeste-tittel">Sist ut fra Spørretimen</h2>
+  <div class="divider" aria-hidden="true"><span></span></div>
+  <p class="lead">Nytt innhold fra begge sporene – lange samtaler og korte forklaringer.</p>
+</div>
+        <div class="grid grid-4">
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="kort-forklart"
+      data-tema="okonomi"
+      data-undertemaer="krypto-og-blockchain investering"
+      data-status="publisert"
+      data-publisert="2026-09-11"
+      data-sok="hva er bitcoin? penger uten en bank i midten bitcoin er digitale penger uten sentral utsteder. her er hvordan det virker, hvor verdien kommer fra, og hvorfor det fortsatt diskuteres om det er en valuta eller en spekulasjonsgjenstand. økonomi kort forklart krypto &amp; blockchain investering bitcoin krypto kryptovaluta blokkjede">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Kort forklart · Økonomi</p>
+        <h3 class="kort-tittel"><a href="/forklart/hva-er-bitcoin/" data-spor="related_content_click" data-spor-id="hva-er-bitcoin">Hva er bitcoin?</a></h3>
+        
+        <p class="kort-beskrivelse">Bitcoin er digitale penger uten sentral utsteder. Her er hvordan det virker, hvor verdien kommer fra, og hvorfor det fortsatt diskuteres om det er en valuta eller en spekulasjonsgjenstand.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><time datetime="2026-09-11">11. september 2026</time></div>
+          
         </div>
-        <div class="grid grid-3" id="episodeliste-forside">
-          <!-- Episodekortene fylles inn fra js/episodes.js -->
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="kort-forklart"
+      data-tema="okonomi"
+      data-undertemaer="krypto-og-blockchain"
+      data-status="publisert"
+      data-publisert="2026-09-09"
+      data-sok="hva er blockchain? en protokoll for å bli enige uten en mellommann blockchain er en delt oversikt over transaksjoner som mange parter fører sammen, uten en sentral eier. her er hvordan den virker, hva den løser, og hvor den ikke passer. økonomi kort forklart krypto &amp; blockchain blockchain blokkjede krypto teknologi">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Kort forklart · Økonomi</p>
+        <h3 class="kort-tittel"><a href="/forklart/hva-er-blockchain/" data-spor="related_content_click" data-spor-id="hva-er-blockchain">Hva er blockchain?</a></h3>
+        
+        <p class="kort-beskrivelse">Blockchain er en delt oversikt over transaksjoner som mange parter fører sammen, uten en sentral eier. Her er hvordan den virker, hva den løser, og hvor den ikke passer.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><time datetime="2026-09-09">9. september 2026</time></div>
+          
         </div>
-        <p class="text-center mt-3">
-          <a class="btn btn-ghost" href="episoder.html">Se alle episoder</a>
-        </p>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="laer-noe-nytt"
+      data-tema="teknologi-og-ai"
+      data-undertemaer="kunstig-intelligens fremtidens-arbeidsliv"
+      data-status="publisert"
+      data-publisert="2026-09-04"
+      data-sok="hva kunstig intelligens faktisk kan – og ikke kan en nøktern gjennomgang uten hype språkmodeller er blitt allemannseie på kort tid. her er hva teknologien faktisk gjør, hvor den er nyttig, hvor den svikter, og hva det betyr for vanlige arbeidsplasser. teknologi &amp; ai lær noe nytt kunstig intelligens fremtidens arbeidsliv ki ai språkmodell arbeidsliv">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Lær noe nytt · Teknologi &amp; AI</p>
+        <h3 class="kort-tittel"><a href="/forklart/hva-kunstig-intelligens-faktisk-kan/" data-spor="related_content_click" data-spor-id="hva-kunstig-intelligens-faktisk-kan">Hva kunstig intelligens faktisk kan – og ikke kan</a></h3>
+        
+        <p class="kort-beskrivelse">Språkmodeller er blitt allemannseie på kort tid. Her er hva teknologien faktisk gjør, hvor den er nyttig, hvor den svikter, og hva det betyr for vanlige arbeidsplasser.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><time datetime="2026-09-04">4. september 2026</time></div>
+          
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="kort-forklart"
+      data-tema="okonomi"
+      data-undertemaer="investering eiendom"
+      data-status="publisert"
+      data-publisert="2026-09-02"
+      data-sok="hva er yield? avkastning målt mot det du betalte yield er avkastning satt i forhold til prisen. her er hva begrepet betyr for obligasjoner, aksjeutbytte og eiendom – og hvorfor høy yield ikke uten videre er et godt tegn. økonomi kort forklart investering eiendom yield obligasjoner utbytte direkteavkastning">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Kort forklart · Økonomi</p>
+        <h3 class="kort-tittel"><a href="/forklart/hva-er-yield/" data-spor="related_content_click" data-spor-id="hva-er-yield">Hva er yield?</a></h3>
+        
+        <p class="kort-beskrivelse">Yield er avkastning satt i forhold til prisen. Her er hva begrepet betyr for obligasjoner, aksjeutbytte og eiendom – og hvorfor høy yield ikke uten videre er et godt tegn.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><time datetime="2026-09-02">2. september 2026</time></div>
+          
+        </div>
+      </div>
+    </article>
+  </div>
       </div>
     </section>
 
-    <!-- ØKONOMISERIEN (teaser) -->
-    <section class="section" aria-labelledby="okonomi-tittel">
-      <div class="container two-col">
-        <div>
-          <span class="eyebrow">Ny serie</span>
-          <h2 id="okonomi-tittel">Økonomiserien</h2>
-          <div class="divider" aria-hidden="true"><span></span></div>
-          <p class="lead">
-            Seks kommende episoder om personlig økonomi, sparing og investering –
-            og om hvorfor vi gjør som vi gjør med penger.
-          </p>
-          <p>
-            De fleste av oss lærte aldri noe særlig om økonomi på skolen. Vi tar for
-            oss ideene som har formet hvordan folk tenker om privatøkonomi: hva som
-            skiller en eiendel fra en gjeld, hvor kraftig renters rente faktisk er
-            over tid, og hvilke tankefeller som gjør at vi kjøper dyrt og selger
-            billig.
-          </p>
-          <p>
-            Episodene er ikke spilt inn ennå – så stem på dem du vil høre først.
-          </p>
-          <p>
-            <a class="btn btn-primary" href="okonomiserien.html">Les om serien og stem</a>
-          </p>
-        </div>
-        <div>
-          <h3>Dette tar vi for oss</h3>
-          <ul class="topic-list">
-            <li>Eiendeler og gjeld</li>
-            <li>Sparing og buffer</li>
-            <li>Renters rente</li>
-            <li>Aksjer og fond</li>
-            <li>Sikkerhetsmargin</li>
-            <li>Tapsaversjon</li>
-            <li>Budrunder og forhandling</li>
-            <li>Risikospredning</li>
-            <li>Økonomisk frihet</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- KORT OM PODCASTEN -->
-    <section class="section section-alt" aria-labelledby="om-tittel">
-      <div class="container two-col">
-        <div>
-          <span class="eyebrow">Om Spørretimen</span>
-          <h2 id="om-tittel">Gode spørsmål. Ekte svar.</h2>
-          <div class="divider" aria-hidden="true"><span></span></div>
-          <p class="lead">
-            Spørretimen er en bred samtalepodcast der mennesker med noe på hjertet får tid
-            til å fortelle – og der spørsmålene er like viktige som svarene.
-          </p>
-          <p>
-            Fra næringslivsledere og fagfolk til idrettsutøvere, frivillige og folk med
-            helt spesielle historier: Spørretimen handler om å forstå, ikke å avsløre.
-            Profesjonelt, men aldri stivt.
-          </p>
-          <p>
-            <a class="btn btn-ghost" href="om-podcasten.html">Les mer om podcasten</a>
-          </p>
-        </div>
-        <div>
-          <h3>Temaene vi dekker</h3>
-          <ul class="topic-list">
-            <li>Arbeidsliv</li>
-            <li>Næringsliv</li>
-            <li>Teknologi</li>
-            <li>Helse</li>
-            <li>TV og media</li>
-            <li>Friluftsliv</li>
-            <li>Idrett</li>
-            <li>Frivillighet</li>
-            <li>Musikk</li>
-            <li>Psykologi</li>
-            <li>Personlige historier</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- SPALTENE (teaser) -->
-    <section class="section" aria-labelledby="spaltene-tittel">
+    <section class="section" aria-labelledby="univers-tittel">
       <div class="container">
         <div class="section-head center">
-          <span class="eyebrow">Faste innslag</span>
-          <h2 id="spaltene-tittel">Spaltene</h2>
-          <div class="divider" aria-hidden="true"><span></span></div>
-          <p class="lead">Tre faste spalter som går igjen i episodene – og som gjestene aldri helt slipper unna.</p>
+  <span class="eyebrow">To spor</span>
+  <h2 id="univers-tittel">To podkaster – ett univers</h2>
+  <div class="divider" aria-hidden="true"><span></span></div>
+  <p class="lead">Samme nysgjerrighet, to måter å jobbe på. Den ene tar tiden som trengs med et menneske. Den andre tar tiden som trengs med en idé.</p>
+</div>
+        <div class="grid grid-2 serie-grid">
+        <article class="serie-kort serie-samtaler">
+          <p class="serie-navn">Spørretimen</p>
+          <h3>Samtalene</h3>
+          <p>Lange samtaler med mennesker med interessante erfaringer, historier, yrker og kunnskap.</p>
+          <a class="btn btn-ghost" href="/samtaler/">Se samtaler</a>
+        </article>
+        <article class="serie-kort serie-forklart">
+          <p class="serie-navn">Spørretimen Forklart</p>
+          <h3>Ideene</h3>
+          <p>Økonomi, teknologi, psykologi, bøker og andre temaer forklart forståelig.</p>
+          <a class="btn btn-ghost" href="/forklart/">Utforsk Forklart</a>
+        </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="temaer-tittel">
+      <div class="container">
+        <div class="section-head center">
+  <span class="eyebrow">Utforsk</span>
+  <h2 id="temaer-tittel">Temaer</h2>
+  <div class="divider" aria-hidden="true"><span></span></div>
+  <p class="lead">Innholdet er sortert etter fagområde, slik at du kan grave deg ned i det du faktisk vil forstå bedre.</p>
+</div>
         <div class="grid grid-3">
-          <article class="card column-card">
-            <span class="column-no" aria-hidden="true">1</span>
-            <h3>«Ka e greia?»</h3>
-            <p class="column-tag">Fag, forklart for folk.</p>
-            <p>Gjesten forklarer noe fra sitt eget fagfelt så enkelt at alle henger med – uten stammespråk.</p>
-          </article>
-          <article class="card column-card">
-            <span class="column-no" aria-hidden="true">2</span>
-            <h3>«Myte eller fakta»</h3>
-            <p class="column-tag">Påstander på prøve.</p>
-            <p>Vi kaster påstander på bordet, og gjesten avgjør: Er dette myte – eller faktisk sant?</p>
-          </article>
-          <article class="card column-card">
-            <span class="column-no" aria-hidden="true">3</span>
-            <h3>«Dyrt eller verdt det?»</h3>
-            <p class="column-tag">Ærlige dommer.</p>
-            <p>Produkter, opplevelser og investeringer får sin dom: Er det bare dyrt – eller faktisk verdt det?</p>
-          </article>
+        <article class="tema-kort">
+      <h3><a href="/temaer/okonomi/">Økonomi</a></h3>
+      <p>Penger, investering, markeder og hvordan økonomien fungerer.</p>
+      
+    </article>
+        <article class="tema-kort">
+      <h3><a href="/temaer/teknologi-og-ai/">Teknologi &amp; AI</a></h3>
+      <p>Kunstig intelligens, data, automatisering og fremtidens teknologi.</p>
+      
+    </article>
+        <article class="tema-kort">
+      <h3><a href="/temaer/psykologi-og-beslutninger/">Psykologi &amp; beslutninger</a></h3>
+      <p>Hvordan mennesker tenker, velger og tar beslutninger.</p>
+      
+    </article>
+        <article class="tema-kort">
+      <h3><a href="/temaer/laering/">Læring</a></h3>
+      <p>Hukommelse, fokus, bøker og hvordan vi lærer.</p>
+      
+    </article>
+        <article class="tema-kort">
+      <h3><a href="/temaer/arbeidsliv-og-naeringsliv/">Arbeidsliv &amp; næringsliv</a></h3>
+      <p>Karriere, bedrifter, ledelse og arbeidslivet.</p>
+      
+    </article>
+        <article class="tema-kort">
+      <h3><a href="/temaer/samfunn/">Samfunn</a></h3>
+      <p>Fenomenene og systemene som påvirker verden rundt oss.</p>
+      
+    </article>
         </div>
-        <p class="text-center mt-3">
-          <a class="btn btn-ghost" href="spaltene.html">Mer om spaltene</a>
-        </p>
+        <p class="text-center mt-3"><a class="btn btn-ghost" href="/temaer/">Se alle temaer og undertemaer</a></p>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="section">
+    <section class="section" aria-labelledby="populaert-tittel">
       <div class="container">
-        <div class="cta-banner">
-          <span class="eyebrow">Bli med</span>
-          <h2>Kjenner du noen som burde vært gjest?</h2>
-          <p>Spørretimen lever av gode historier og folk som kan noe. Tips oss – om deg selv eller noen du kjenner.</p>
-          <a class="btn btn-primary" href="kontakt.html">Foreslå en gjest</a>
+        <div class="section-head">
+  <span class="eyebrow">Populært akkurat nå</span>
+  <h2 id="populaert-tittel">Mest lest og hørt</h2>
+  <div class="divider" aria-hidden="true"><span></span></div>
+  <p class="lead">Innholdet som får mest oppmerksomhet om dagen.</p>
+</div>
+        <div class="grid grid-3">
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="kort-forklart"
+      data-tema="okonomi"
+      data-undertemaer="krypto-og-blockchain investering"
+      data-status="publisert"
+      data-publisert="2026-09-11"
+      data-sok="hva er bitcoin? penger uten en bank i midten bitcoin er digitale penger uten sentral utsteder. her er hvordan det virker, hvor verdien kommer fra, og hvorfor det fortsatt diskuteres om det er en valuta eller en spekulasjonsgjenstand. økonomi kort forklart krypto &amp; blockchain investering bitcoin krypto kryptovaluta blokkjede">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Kort forklart · Økonomi</p>
+        <h3 class="kort-tittel"><a href="/forklart/hva-er-bitcoin/" data-spor="related_content_click" data-spor-id="hva-er-bitcoin">Hva er bitcoin?</a></h3>
+        
+        <p class="kort-beskrivelse">Bitcoin er digitale penger uten sentral utsteder. Her er hvordan det virker, hvor verdien kommer fra, og hvorfor det fortsatt diskuteres om det er en valuta eller en spekulasjonsgjenstand.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><time datetime="2026-09-11">11. september 2026</time></div>
+          
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="laer-noe-nytt"
+      data-tema="teknologi-og-ai"
+      data-undertemaer="kunstig-intelligens fremtidens-arbeidsliv"
+      data-status="publisert"
+      data-publisert="2026-09-04"
+      data-sok="hva kunstig intelligens faktisk kan – og ikke kan en nøktern gjennomgang uten hype språkmodeller er blitt allemannseie på kort tid. her er hva teknologien faktisk gjør, hvor den er nyttig, hvor den svikter, og hva det betyr for vanlige arbeidsplasser. teknologi &amp; ai lær noe nytt kunstig intelligens fremtidens arbeidsliv ki ai språkmodell arbeidsliv">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Lær noe nytt · Teknologi &amp; AI</p>
+        <h3 class="kort-tittel"><a href="/forklart/hva-kunstig-intelligens-faktisk-kan/" data-spor="related_content_click" data-spor-id="hva-kunstig-intelligens-faktisk-kan">Hva kunstig intelligens faktisk kan – og ikke kan</a></h3>
+        
+        <p class="kort-beskrivelse">Språkmodeller er blitt allemannseie på kort tid. Her er hva teknologien faktisk gjør, hvor den er nyttig, hvor den svikter, og hva det betyr for vanlige arbeidsplasser.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><time datetime="2026-09-04">4. september 2026</time></div>
+          
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="kort-forklart"
+      data-tema="okonomi"
+      data-undertemaer="privatokonomi investering"
+      data-status="publisert"
+      data-publisert="2026-08-12"
+      data-sok="hva er renters rente? hvorfor tid betyr mer enn avkastning renters rente er at avkastningen din selv begynner å gi avkastning. her er hvordan effekten virker, hvorfor den eksploderer mot slutten – og hvordan den virker mot deg når du har dyr gjeld. økonomi kort forklart privatøkonomi investering renters rente sparing avkastning compounding">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Kort forklart · Økonomi</p>
+        <h3 class="kort-tittel"><a href="/forklart/hva-er-renters-rente/" data-spor="related_content_click" data-spor-id="hva-er-renters-rente">Hva er renters rente?</a></h3>
+        
+        <p class="kort-beskrivelse">Renters rente er at avkastningen din selv begynner å gi avkastning. Her er hvordan effekten virker, hvorfor den eksploderer mot slutten – og hvordan den virker mot deg når du har dyr gjeld.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><time datetime="2026-08-12">12. august 2026</time></div>
+          
+        </div>
+      </div>
+    </article>
+  </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="samtaler-tittel">
+      <div class="container">
+        <div class="section-head">
+  <span class="eyebrow">Spørretimen</span>
+  <h2 id="samtaler-tittel">Samtalene</h2>
+  <div class="divider" aria-hidden="true"><span></span></div>
+  <p class="lead">Lange samtaler med mennesker med interessante erfaringer, historier, yrker og kunnskap.</p>
+</div>
+        <div class="grid grid-3">
+    <article class="kort"
+      data-serie="sporretimen"
+      data-format="samtale"
+      data-tema="teknologi-og-ai"
+      data-undertemaer="kunstig-intelligens fremtidens-arbeidsliv"
+      data-status="kommer"
+      data-publisert=""
+      data-sok="kunstig intelligens – hva betyr det for jobben din? hva skjer med norske arbeidsplasser når kunstig intelligens tar over rutineoppgavene? en samtale om muligheter, uro og hva som faktisk er verdt å lære seg nå. gjest ikke annonsert teknologi &amp; ai samtale kunstig intelligens fremtidens arbeidsliv ki automatisering arbeidsliv omstilling">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-samtaler">Spørretimen</p>
+      <p class="kort-format">Samtale · Teknologi &amp; AI</p>
+        <h3 class="kort-tittel"><a href="/samtaler/kunstig-intelligens-og-jobben-din/" data-spor="related_content_click" data-spor-id="kunstig-intelligens-og-jobben-din">Kunstig intelligens – hva betyr det for jobben din?</a></h3>
+        <p class="kort-gjest">Gjest: Gjest ikke annonsert</p>
+        <p class="kort-beskrivelse">Hva skjer med norske arbeidsplasser når kunstig intelligens tar over rutineoppgavene? En samtale om muligheter, uro og hva som faktisk er verdt å lære seg nå.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><span class="badge">Kommer</span></div>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="content"
+            data-interesse-id="kunstig-intelligens-og-jobben-din"
+            data-interesse-tittel="Kunstig intelligens – hva betyr det for jobben din?"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre denne</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen"
+      data-format="samtale"
+      data-tema="arbeidsliv-og-naeringsliv"
+      data-undertemaer="grunderskap karriere"
+      data-status="publisert"
+      data-publisert="2026-07-08"
+      data-sok="fra fjelltopp til styrerom om å bygge selskap med samme tålmodighet som en lang fjelltur – og hvorfor de beste beslutningene sjelden tas på kontoret. gjestenavn etternavn arbeidsliv &amp; næringsliv samtale gründerskap karriere gründer friluftsliv beslutninger tålmodighet">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-samtaler">Spørretimen</p>
+      <p class="kort-format">Samtale · Arbeidsliv &amp; næringsliv</p>
+        <h3 class="kort-tittel"><a href="/samtaler/fra-fjelltopp-til-styrerom/" data-spor="related_content_click" data-spor-id="fra-fjelltopp-til-styrerom">Fra fjelltopp til styrerom</a></h3>
+        <p class="kort-gjest">Gjest: Gjestenavn Etternavn, gründer og friluftsentusiast</p>
+        <p class="kort-beskrivelse">Om å bygge selskap med samme tålmodighet som en lang fjelltur – og hvorfor de beste beslutningene sjelden tas på kontoret.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><time datetime="2026-07-08">8. juli 2026</time><span class="sep">·</span><span>54 min</span></div>
+          
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen"
+      data-format="samtale"
+      data-tema="samfunn"
+      data-undertemaer="helse"
+      data-status="publisert"
+      data-publisert="2026-06-24"
+      data-sok="myter om psykisk helse – hva sier fagfolkene? en psykolog rydder opp i det vi tror vi vet om stress, søvn og terapi – og tar en runde med påstandene som lever sitt eget liv på nett. gjestenavn etternavn samfunn samtale helse psykisk helse stress søvn terapi">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-samtaler">Spørretimen</p>
+      <p class="kort-format">Samtale · Samfunn</p>
+        <h3 class="kort-tittel"><a href="/samtaler/myter-om-psykisk-helse/" data-spor="related_content_click" data-spor-id="myter-om-psykisk-helse">Myter om psykisk helse – hva sier fagfolkene?</a></h3>
+        <p class="kort-gjest">Gjest: Gjestenavn Etternavn, psykolog</p>
+        <p class="kort-beskrivelse">En psykolog rydder opp i det vi tror vi vet om stress, søvn og terapi – og tar en runde med påstandene som lever sitt eget liv på nett.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><time datetime="2026-06-24">24. juni 2026</time><span class="sep">·</span><span>61 min</span></div>
+          
+        </div>
+      </div>
+    </article>
+  </div>
+        <p class="text-center mt-3"><a class="btn btn-ghost" href="/samtaler/">Se alle samtaler</a></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="forklart-tittel">
+      <div class="container">
+        <div class="section-head">
+  <span class="eyebrow">Spørretimen Forklart</span>
+  <h2 id="forklart-tittel">Ideene</h2>
+  <div class="divider" aria-hidden="true"><span></span></div>
+  <p class="lead">Økonomi, teknologi, psykologi, bøker og andre temaer forklart forståelig.</p>
+</div>
+        <div class="grid grid-3">
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="boker-forklart"
+      data-tema="okonomi"
+      data-undertemaer="privatokonomi atferdsokonomi"
+      data-status="kommer"
+      data-publisert=""
+      data-sok="hvorfor smarte mennesker tar dårlige valg med penger the psychology of money forklart økonomi er ikke matematikk, det er oppførsel. om flaks og risiko, renters rente som den mest undervurderte kraften i økonomi, og hvorfor «nok» er et av de vanskeligste begrepene å definere for seg selv. økonomi bøker forklart privatøkonomi atferdsøkonomi psykologi sparing renters rente risiko">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Bøker forklart · Økonomi</p>
+        <h3 class="kort-tittel"><a href="/forklart/hvorfor-smarte-mennesker-tar-darlige-valg-med-penger/" data-spor="related_content_click" data-spor-id="hvorfor-smarte-mennesker-tar-darlige-valg-med-penger">Hvorfor smarte mennesker tar dårlige valg med penger</a></h3>
+        
+        <p class="kort-beskrivelse">Økonomi er ikke matematikk, det er oppførsel. Om flaks og risiko, renters rente som den mest undervurderte kraften i økonomi, og hvorfor «nok» er et av de vanskeligste begrepene å definere for seg selv.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><span class="badge">Kommer</span></div>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="content"
+            data-interesse-id="hvorfor-smarte-mennesker-tar-darlige-valg-med-penger"
+            data-interesse-tittel="Hvorfor smarte mennesker tar dårlige valg med penger"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre denne</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="boker-forklart"
+      data-tema="okonomi"
+      data-undertemaer="investering"
+      data-status="kommer"
+      data-publisert=""
+      data-sok="hvordan tenke om risiko når du investerer the intelligent investor forklart forskjellen på å investere og å spekulere, og hvorfor temperament slår intelligens på børsen. om sikkerhetsmargin og markedet som en humørsyk forretningspartner. økonomi bøker forklart investering investering sikkerhetsmargin aksjer verdi">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Bøker forklart · Økonomi</p>
+        <h3 class="kort-tittel"><a href="/forklart/hvordan-tenke-om-risiko-nar-du-investerer/" data-spor="related_content_click" data-spor-id="hvordan-tenke-om-risiko-nar-du-investerer">Hvordan tenke om risiko når du investerer</a></h3>
+        
+        <p class="kort-beskrivelse">Forskjellen på å investere og å spekulere, og hvorfor temperament slår intelligens på børsen. Om sikkerhetsmargin og markedet som en humørsyk forretningspartner.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><span class="badge">Kommer</span></div>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="content"
+            data-interesse-id="hvordan-tenke-om-risiko-nar-du-investerer"
+            data-interesse-tittel="Hvordan tenke om risiko når du investerer"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre denne</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="boker-forklart"
+      data-tema="okonomi"
+      data-undertemaer="privatokonomi eiendom"
+      data-status="kommer"
+      data-publisert=""
+      data-sok="hva skiller en eiendel fra en gjeld? rich dad poor dad forklart om skillet mellom det som putter penger i lomma di og det som tar penger ut – og hvorfor spørsmålet om boligen er en investering, er mer omstridt enn mange tror. økonomi bøker forklart privatøkonomi eiendom eiendeler gjeld bolig privatøkonomi">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Bøker forklart · Økonomi</p>
+        <h3 class="kort-tittel"><a href="/forklart/hva-skiller-en-eiendel-fra-en-gjeld/" data-spor="related_content_click" data-spor-id="hva-skiller-en-eiendel-fra-en-gjeld">Hva skiller en eiendel fra en gjeld?</a></h3>
+        
+        <p class="kort-beskrivelse">Om skillet mellom det som putter penger i lomma di og det som tar penger ut – og hvorfor spørsmålet om boligen er en investering, er mer omstridt enn mange tror.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><span class="badge">Kommer</span></div>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="content"
+            data-interesse-id="hva-skiller-en-eiendel-fra-en-gjeld"
+            data-interesse-tittel="Hva skiller en eiendel fra en gjeld?"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre denne</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="boker-forklart"
+      data-tema="okonomi"
+      data-undertemaer="privatokonomi"
+      data-status="kommer"
+      data-publisert=""
+      data-sok="de eldste sparerådene som fortsatt virker the richest man in babylon forklart «betal deg selv først» høres banalt ut, men er kjernen i noen av de eldste sparerådene vi har. vi tester om de holder i norsk privatøkonomi i dag. økonomi bøker forklart privatøkonomi sparing budsjett buffer gjeld">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Bøker forklart · Økonomi</p>
+        <h3 class="kort-tittel"><a href="/forklart/de-eldste-sparerodene-som-fortsatt-virker/" data-spor="related_content_click" data-spor-id="de-eldste-sparerodene-som-fortsatt-virker">De eldste sparerådene som fortsatt virker</a></h3>
+        
+        <p class="kort-beskrivelse">«Betal deg selv først» høres banalt ut, men er kjernen i noen av de eldste sparerådene vi har. Vi tester om de holder i norsk privatøkonomi i dag.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><span class="badge">Kommer</span></div>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="content"
+            data-interesse-id="de-eldste-sparerodene-som-fortsatt-virker"
+            data-interesse-tittel="De eldste sparerådene som fortsatt virker"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre denne</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="boker-forklart"
+      data-tema="psykologi-og-beslutninger"
+      data-undertemaer="tankefeller atferdsokonomi risiko-og-usikkerhet"
+      data-status="kommer"
+      data-publisert=""
+      data-sok="tankefellene som koster deg penger thinking, fast and slow forklart hjernen tar snarveier, og de koster deg penger. om tapsaversjon, ankereffekten og overdreven selvtillit – og hvordan de styrer alt fra budrunder til lønnsforhandlinger. psykologi &amp; beslutninger bøker forklart tankefeller atferdsøkonomi risiko og usikkerhet tankefeller tapsaversjon ankereffekt beslutninger">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Bøker forklart · Psykologi &amp; beslutninger</p>
+        <h3 class="kort-tittel"><a href="/forklart/tankefellene-som-koster-deg-penger/" data-spor="related_content_click" data-spor-id="tankefellene-som-koster-deg-penger">Tankefellene som koster deg penger</a></h3>
+        
+        <p class="kort-beskrivelse">Hjernen tar snarveier, og de koster deg penger. Om tapsaversjon, ankereffekten og overdreven selvtillit – og hvordan de styrer alt fra budrunder til lønnsforhandlinger.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><span class="badge">Kommer</span></div>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="content"
+            data-interesse-id="tankefellene-som-koster-deg-penger"
+            data-interesse-tittel="Tankefellene som koster deg penger"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre denne</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="boker-forklart"
+      data-tema="arbeidsliv-og-naeringsliv"
+      data-undertemaer="ledelse investering"
+      data-status="kommer"
+      data-publisert=""
+      data-sok="å sette egne beslutninger i system principles forklart hva skjer når du behandler beslutninger som et system i stedet for magefølelse? om å lære av egne feil satt i system, radikal åpenhet og risikospredning. arbeidsliv &amp; næringsliv bøker forklart ledelse investering beslutninger ledelse prinsipper risiko">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Bøker forklart · Arbeidsliv &amp; næringsliv</p>
+        <h3 class="kort-tittel"><a href="/forklart/a-sette-egne-beslutninger-i-system/" data-spor="related_content_click" data-spor-id="a-sette-egne-beslutninger-i-system">Å sette egne beslutninger i system</a></h3>
+        
+        <p class="kort-beskrivelse">Hva skjer når du behandler beslutninger som et system i stedet for magefølelse? Om å lære av egne feil satt i system, radikal åpenhet og risikospredning.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><span class="badge">Kommer</span></div>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="content"
+            data-interesse-id="a-sette-egne-beslutninger-i-system"
+            data-interesse-tittel="Å sette egne beslutninger i system"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre denne</span>
+          </button>
+        </div>
+      </div>
+    </article>
+  </div>
+        <p class="text-center mt-3"><a class="btn btn-ghost" href="/forklart/">Utforsk Forklart</a></p>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="interesse-tittel">
+      <div class="container">
+        <div class="section-head center">
+  <span class="eyebrow">Din stemme</span>
+  <h2 id="interesse-tittel">Hva vil du lære mer om?</h2>
+  <div class="divider" aria-hidden="true"><span></span></div>
+  <p class="lead">Vi tester stadig nye temaer. Er interessen stor nok, utvikles enkelte temaer videre til lengre episoder, serier, kurs eller foredrag.</p>
+</div>
+        <div class="grid grid-3">
+        <article class="interesse-kort">
+          <h3>AI i arbeidslivet</h3>
+          <p>Hva endrer seg faktisk i vanlige jobber når verktøyene blir bedre?</p>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="topic"
+            data-interesse-id="ai-i-arbeidslivet"
+            data-interesse-tittel="AI i arbeidslivet"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre mer</span>
+          </button>
+        </article>
+        <article class="interesse-kort">
+          <h3>Hvordan forstå økonomien</h3>
+          <p>Renter, inflasjon og konjunkturer – forklart så det henger sammen.</p>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="topic"
+            data-interesse-id="hvordan-forsta-okonomien"
+            data-interesse-tittel="Hvordan forstå økonomien"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre mer</span>
+          </button>
+        </article>
+        <article class="interesse-kort">
+          <h3>Psykologien bak gode beslutninger</h3>
+          <p>Hvordan vi velger, hvor vi bommer, og hva som faktisk hjelper.</p>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="topic"
+            data-interesse-id="psykologien-bak-gode-beslutninger"
+            data-interesse-tittel="Psykologien bak gode beslutninger"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre mer</span>
+          </button>
+        </article>
+        <article class="interesse-kort">
+          <h3>Bitcoin og blockchain</h3>
+          <p>Teknologien bak, og hva den er og ikke er god til.</p>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="topic"
+            data-interesse-id="bitcoin-og-blockchain"
+            data-interesse-tittel="Bitcoin og blockchain"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre mer</span>
+          </button>
+        </article>
+        <article class="interesse-kort">
+          <h3>Hukommelse og læring</h3>
+          <p>Hvordan få kunnskap til å sitte, uten å lese mer.</p>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="topic"
+            data-interesse-id="hukommelse-og-laering"
+            data-interesse-tittel="Hukommelse og læring"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre mer</span>
+          </button>
+        </article>
+        <article class="interesse-kort">
+          <h3>Data og beslutninger</h3>
+          <p>Fra tall på et ark til noe en organisasjon faktisk gjør noe med.</p>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="topic"
+            data-interesse-id="data-og-beslutninger"
+            data-interesse-tittel="Data og beslutninger"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre mer</span>
+          </button>
+        </article>
         </div>
       </div>
     </section>
 
+    <section class="section" aria-labelledby="profil-tittel">
+      <div class="container two-col">
+        <div>
+          <span class="eyebrow">Programleder</span>
+          <h2 id="profil-tittel">Jan Sindre Heltne</h2>
+          <div class="divider" aria-hidden="true"><span></span></div>
+          <p class="lead">Programleder i Spørretimen og fagformidler</p>
+          <p>Jan Sindre Heltne er programleder i Spørretimen. Han bruker podkasten til å utforske økonomi, teknologi, næringsliv, læring og menneskelig beslutningstaking.</p>
+          <p><a class="btn btn-ghost" href="/jan-sindre-heltne/">Les mer</a></p>
+        </div>
+        <figure class="portrait-frame">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          <figcaption>Portrett kommer</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="foredrag-tittel">
+      <div class="container">
+        <div class="section-head center">
+  <span class="eyebrow">På sikt</span>
+  <h2 id="foredrag-tittel">Foredrag og samarbeid</h2>
+  <div class="divider" aria-hidden="true"><span></span></div>
+  <p class="lead">Noen av temaene som utforskes gjennom Spørretimen utvikles videre til foredrag og presentasjoner for bedrifter og arrangementer.</p>
+</div>
+        <ul class="topic-list sentrert">
+          <li><a href="/foredrag/#okonomi-og-beslutninger">Økonomi og beslutninger</a></li>
+          <li><a href="/foredrag/#ai-og-fremtidens-arbeidsliv">AI og fremtidens arbeidsliv</a></li>
+          <li><a href="/foredrag/#data-til-beslutning">Data til beslutning</a></li>
+          <li><a href="/foredrag/#laering-og-hukommelse">Læring og hukommelse</a></li>
+          <li><a href="/foredrag/#teknologi-og-naeringsliv">Teknologi og næringsliv</a></li>
+        </ul>
+        <p class="text-center mt-3"><a class="btn btn-ghost" href="/foredrag/">Utforsk foredrag</a></p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="assets/logo-sporretimen-gull.svg" alt="Spørretimen" width="198" height="34">
-          <p>En podcast om folk, erfaringer og spørsmålene som faktisk er verdt å stille. Med Jan Sindre Heltne.</p>
+          <img src="/assets/logo-sporretimen-gull.svg" alt="Spørretimen" width="198" height="34">
+          <p>Spørretimen utforsker mennesker, ideer og temaer det er verdt å forstå bedre. Gjennom lange samtaler og korte, kildebaserte forklaringer gjør vi kompliserte ting lettere å forstå.</p>
         </div>
         <div>
-          <h4>Sider</h4>
+          <h2 class="footer-tittel">Innhold</h2>
           <ul>
-            <li><a href="om-podcasten.html">Om podcasten</a></li>
-            <li><a href="programlederen.html">Programleder</a></li>
-            <li><a href="episoder.html">Episoder</a></li>
-            <li><a href="okonomiserien.html">Økonomiserien</a></li>
-            <li><a href="spaltene.html">Spaltene</a></li>
-            <li><a href="gjester.html">Gjester</a></li>
-            <li><a href="annonsering.html">Annonsering og samarbeid</a></li>
+            <li><a href="/samtaler/">Samtaler</a></li>
+            <li><a href="/forklart/">Spørretimen Forklart</a></li>
+            <li><a href="/temaer/">Temaer</a></li>
+            <li><a href="/temaer/okonomi/">Økonomi</a></li>
+            <li><a href="/gjester/">Gjester</a></li>
+            <li><a href="/sok/">Søk</a></li>
           </ul>
         </div>
         <div>
-          <h4>Følg Spørretimen</h4>
+          <h2 class="footer-tittel">Om og kontakt</h2>
           <ul>
-            <li><a data-platform="spotify" href="#">Spotify</a></li>
-            <li><a data-platform="youtube" href="#">YouTube</a></li>
-            <li><a data-platform="instagram" href="#">Instagram</a></li>
-            <li><a data-platform="tiktok" href="#">TikTok</a></li>
-            <li><a data-platform="epost" href="#"><span data-epost-tekst>hei@sporretimen.no</span></a></li>
+            <li><a href="/om/">Om Spørretimen</a></li>
+            <li><a href="/jan-sindre-heltne/">Jan Sindre Heltne</a></li>
+            <li><a href="/foredrag/">Foredrag</a></li>
+            <li><a href="/spaltene/">Spaltene</a></li>
+            <li><a href="/kontakt/">Kontakt</a></li>
+            <li><a href="/kontakt/#foreslaa-gjest">Foreslå gjest</a></li>
+            <li><a href="/samarbeid/">Annonsering og samarbeid</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-tittel">Følg og lytt</h2>
+          <ul>
+            <li><a href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer" data-spor="spotify_click">Spotify</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" data-spor="youtube_click">YouTube</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" data-spor="instagram_click">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" data-spor="tiktok_click">TikTok</a></li>
+            <li><a href="mailto:hei@sporretimen.no" data-spor="contact_click">hei@sporretimen.no</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span>© <span data-year>2026</span> Spørretimen. Alle rettigheter forbeholdt.</span>
-        <span><a href="kontakt.html">Kontakt</a> · <a href="personvern.html">Personvern</a></span>
+        <span><a href="/kontakt/">Kontakt</a> · <a href="/personvern/">Personvern</a> · <a href="/redaksjonelle-prinsipper/">Redaksjonelle prinsipper</a></span>
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-  <script src="js/episodes.js"></script>
+  <script src="/js/config.js" defer></script>
+  <script src="/js/analytics.js" defer></script>
+  <script src="/js/interesse.js" defer></script>
+  <script src="/js/main.js" defer></script>
 </body>
 </html>

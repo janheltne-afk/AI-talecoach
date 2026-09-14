@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hva kunstig intelligens faktisk kan – og ikke kan – Spørretimen</title>
+  <meta name="description" content="Språkmodeller er blitt allemannseie på kort tid. Her er hva teknologien faktisk gjør, hvor den er nyttig, hvor den svikter, og hva det betyr for vanlige…">
+  <link rel="canonical" href="https://sporretimen.no/forklart/hva-kunstig-intelligens-faktisk-kan/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Spørretimen">
+  <meta property="og:locale" content="nb_NO">
+  <meta property="og:title" content="Hva kunstig intelligens faktisk kan – og ikke kan – Spørretimen">
+  <meta property="og:description" content="Språkmodeller er blitt allemannseie på kort tid. Her er hva teknologien faktisk gjør, hvor den er nyttig, hvor den svikter, og hva det betyr for vanlige…">
+  <meta property="og:url" content="https://sporretimen.no/forklart/hva-kunstig-intelligens-faktisk-kan/">
+  <meta property="og:image" content="https://sporretimen.no/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hva kunstig intelligens faktisk kan – og ikke kan – Spørretimen">
+  <meta name="twitter:description" content="Språkmodeller er blitt allemannseie på kort tid. Her er hva teknologien faktisk gjør, hvor den er nyttig, hvor den svikter, og hva det betyr for vanlige…">
+  <meta name="twitter:image" content="https://sporretimen.no/assets/og-image.png">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sporretimen.no/#organisasjon",
+      "name": "Spørretimen",
+      "url": "https://sporretimen.no/",
+      "description": "Spørretimen utforsker mennesker, ideer og temaer det er verdt å forstå bedre. Gjennom lange samtaler og korte, kildebaserte forklaringer gjør vi kompliserte ting lettere å forstå.",
+      "logo": "https://sporretimen.no/assets/logo-sporretimen-gull.svg",
+      "email": "hei@sporretimen.no",
+      "founder": {
+        "@id": "https://sporretimen.no/jan-sindre-heltne/#person"
+      },
+      "sameAs": [
+        "https://open.spotify.com/",
+        "https://www.youtube.com/",
+        "https://www.instagram.com/",
+        "https://www.tiktok.com/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://sporretimen.no/#nettsted",
+      "url": "https://sporretimen.no/",
+      "name": "Spørretimen",
+      "inLanguage": "nb-NO",
+      "publisher": {
+        "@id": "https://sporretimen.no/#organisasjon"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forsiden",
+          "item": "https://sporretimen.no/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Forklart",
+          "item": "https://sporretimen.no/forklart/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hva kunstig intelligens faktisk kan – og ikke kan",
+          "item": "https://sporretimen.no/forklart/hva-kunstig-intelligens-faktisk-kan/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://sporretimen.no/forklart/hva-kunstig-intelligens-faktisk-kan/#innhold",
+      "name": "Hva kunstig intelligens faktisk kan – og ikke kan",
+      "headline": "Hva kunstig intelligens faktisk kan – og ikke kan",
+      "url": "https://sporretimen.no/forklart/hva-kunstig-intelligens-faktisk-kan/",
+      "description": "Språkmodeller er blitt allemannseie på kort tid. Her er hva teknologien faktisk gjør, hvor den er nyttig, hvor den svikter, og hva det betyr for vanlige arbeidsplasser.",
+      "inLanguage": "nb-NO",
+      "author": {
+        "@id": "https://sporretimen.no/jan-sindre-heltne/#person"
+      },
+      "publisher": {
+        "@id": "https://sporretimen.no/#organisasjon"
+      },
+      "isPartOf": {
+        "@id": "https://sporretimen.no/#nettsted"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Teknologi & AI",
+          "url": "https://sporretimen.no/temaer/teknologi-og-ai/"
+        },
+        {
+          "@type": "Thing",
+          "name": "Kunstig intelligens",
+          "url": "https://sporretimen.no/temaer/teknologi-og-ai/kunstig-intelligens/"
+        },
+        {
+          "@type": "Thing",
+          "name": "Fremtidens arbeidsliv",
+          "url": "https://sporretimen.no/temaer/teknologi-og-ai/fremtidens-arbeidsliv/"
+        }
+      ],
+      "keywords": "KI, AI, språkmodell, arbeidsliv",
+      "datePublished": "2026-09-04",
+      "dateModified": "2026-09-04",
+      "articleBody": "En språkmodell er trent på svært store mengder tekst, og oppgaven den er trent på er enkel å beskrive: gitt det som står så langt, hva er sannsynlig å komme videre? Gjennom å løse den oppgaven godt nok, har modellene tilegnet seg en imponerende evne til å håndtere språk, struktur, oversettelse og oppsummering. Det er verdt å merke seg hva dette ikke er. Modellen slår ikke opp i en database når den svarer, og den har ingen indre sjekk mot virkeligheten. Den produserer det som ser riktig ut, basert på mønstre. Som regel er det som ser riktig ut også riktig – men ikke alltid, og feilen kommer i samme selvsikre tone som alt annet. Modellene er gode på oppgaver der språk er selve arbeidet: å oppsummere lange dokumenter, omformulere, strukturere rotete notater, lage utkast, oversette og forklare noe på et enklere nivå. De er også nyttige som sparringpartner i en tidlig fase, der poenget ikke er å få riktig svar, men å komme raskere til en liste med muligheter du selv vurderer. Felles for de gode brukstilfellene er at det finnes et menneske som kan vurdere resultatet. Der du selv kan se om svaret holder, er teknologien en tidsbesparelse. Der du ikke kan det, er den en risiko. Den mest kjente svakheten er at modeller kan finne på ting: oppgi kilder som ikke finnes, tall som ikke stemmer, eller detaljer som høres plausible ut. Dette omtales gjerne som hallusinering, og det er ikke en feil som er luket bort, men en konsekvens av hvordan teknologien virker. I tillegg arver modellene skjevheter fra materialet de er trent på, og de er dårlige til å vite hva de ikke vet. En modell sier sjelden «dette er jeg usikker på» med mindre den er bedt om det. For virksomheter kommer også et personvernspørsmål: hva slags informasjon legges inn i verktøyet, hvor behandles den, og hva sier avtalen om videre bruk? Erfaringen så langt tyder på at teknologien sjelden fjerner hele jobber, men ofte endrer sammensetningen av oppgaver i dem. Den delen av arbeidet som består i å produsere førsteutkast, krymper. Den delen som består i å vurdere, prioritere og stå ansvarlig, vokser. Praktisk betyr det at de mest verdifulle ferdighetene fremover neppe er å bruke et bestemt verktøy, men å kunne vurdere om et resultat er godt nok – altså fagkunnskapen som gjør deg i stand til å se når svaret er feil."
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#innhold">Hopp til innhold</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/" aria-label="Spørretimen – til forsiden">
+        <img src="/assets/logo-sporretimen-gull.svg" alt="Spørretimen" width="233" height="40">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="hovedmeny" aria-label="Åpne meny">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="hovedmeny" aria-label="Hovedmeny">
+        <ul>
+          <li><a href="/samtaler/">Samtaler</a></li>
+          <li><a href="/forklart/" aria-current="page">Forklart</a></li>
+          <li><a href="/temaer/">Temaer</a></li>
+          <li><a href="/gjester/">Gjester</a></li>
+          <li><a href="/foredrag/">Foredrag</a></li>
+          <li><a href="/om/">Om</a></li>
+          <li class="nav-sok"><a href="/sok/" aria-label="Søk">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span class="nav-sok-tekst">Søk</span>
+          </a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="innhold">
+    <article class="innholdsside">
+      <header class="page-hero artikkel-topp">
+        <div class="container">
+          <nav class="brodsmuler" aria-label="Brødsmuler">
+    <ol>
+      <li><a href="/">Forsiden</a></li>
+      <li><a href="/forklart/">Forklart</a></li>
+      <li aria-current="page">Hva kunstig intelligens faktisk kan – og ikke kan</li>
+    </ol>
+  </nav>
+          <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Lær noe nytt · Teknologi &amp; AI</p>
+          <h1>Hva kunstig intelligens faktisk kan – og ikke kan</h1>
+          <p class="artikkel-undertittel">En nøktern gjennomgang uten hype</p>
+          <p class="artikkel-meta">Lær noe nytt<span class="sep">·</span><time datetime="2026-09-04">4. september 2026</time></p>
+          
+        </div>
+      </header>
+
+      <div class="section">
+        <div class="container artikkel-layout">
+          <div class="artikkel-hoved">
+            <p class="ingress-stor">Kunstig intelligens diskuteres enten som en revolusjon eller som en boble. Sannheten er mindre dramatisk og mer nyttig: det er et verktøy som er uvanlig godt til noen ting og påfallende dårlig til andre.</p>
+            
+            
+            <section class="artikkel-blokk" aria-labelledby="kort-forklart">
+        <h2 id="kort-forklart">Kort forklart</h2>
+        <p class="ingress-stor">Dagens språkmodeller er trent på enorme mengder tekst til å forutsi hva som er sannsynlig å komme videre. Det gjør dem svært gode på språk, struktur og mønstre – og upålitelige på faktaspørsmål der de ikke har noe å slå opp i.</p>
+      </section>
+            <section class="artikkel-blokk" aria-labelledby="dette-laerer-du">
+        <h2 id="dette-laerer-du">Dette lærer du</h2>
+        <ul class="sjekkliste">
+          <li>Hva en språkmodell faktisk gjør når den svarer</li>
+          <li>Hvorfor modeller kan formulere seg overbevisende og likevel ta feil</li>
+          <li>Hvilke oppgaver teknologien er reelt god på i dag</li>
+          <li>Hvorfor mennesket i loopen fortsatt er avgjørende</li>
+          <li>Hvordan man tenker om KI på egen arbeidsplass</li>
+        </ul>
+      </section>
+            <section class="artikkel-blokk" aria-labelledby="forklaring">
+        <h2 id="forklaring">Forklaring</h2>
+        <h3>Mønstre, ikke forståelse</h3>
+        <p>En språkmodell er trent på svært store mengder tekst, og oppgaven den er trent på er enkel å beskrive: gitt det som står så langt, hva er sannsynlig å komme videre? Gjennom å løse den oppgaven godt nok, har modellene tilegnet seg en imponerende evne til å håndtere språk, struktur, oversettelse og oppsummering.</p>
+        <p>Det er verdt å merke seg hva dette ikke er. Modellen slår ikke opp i en database når den svarer, og den har ingen indre sjekk mot virkeligheten. Den produserer det som ser riktig ut, basert på mønstre. Som regel er det som ser riktig ut også riktig – men ikke alltid, og feilen kommer i samme selvsikre tone som alt annet.</p>
+        <h3>Der teknologien er reelt nyttig</h3>
+        <p>Modellene er gode på oppgaver der språk er selve arbeidet: å oppsummere lange dokumenter, omformulere, strukturere rotete notater, lage utkast, oversette og forklare noe på et enklere nivå.</p>
+        <p>De er også nyttige som sparringpartner i en tidlig fase, der poenget ikke er å få riktig svar, men å komme raskere til en liste med muligheter du selv vurderer.</p>
+        <p>Felles for de gode brukstilfellene er at det finnes et menneske som kan vurdere resultatet. Der du selv kan se om svaret holder, er teknologien en tidsbesparelse. Der du ikke kan det, er den en risiko.</p>
+        <h3>Der den svikter</h3>
+        <p>Den mest kjente svakheten er at modeller kan finne på ting: oppgi kilder som ikke finnes, tall som ikke stemmer, eller detaljer som høres plausible ut. Dette omtales gjerne som hallusinering, og det er ikke en feil som er luket bort, men en konsekvens av hvordan teknologien virker.</p>
+        <p>I tillegg arver modellene skjevheter fra materialet de er trent på, og de er dårlige til å vite hva de ikke vet. En modell sier sjelden «dette er jeg usikker på» med mindre den er bedt om det.</p>
+        <p>For virksomheter kommer også et personvernspørsmål: hva slags informasjon legges inn i verktøyet, hvor behandles den, og hva sier avtalen om videre bruk?</p>
+        <h3>Hva det betyr for arbeidsplassen</h3>
+        <p>Erfaringen så langt tyder på at teknologien sjelden fjerner hele jobber, men ofte endrer sammensetningen av oppgaver i dem. Den delen av arbeidet som består i å produsere førsteutkast, krymper. Den delen som består i å vurdere, prioritere og stå ansvarlig, vokser.</p>
+        <p>Praktisk betyr det at de mest verdifulle ferdighetene fremover neppe er å bruke et bestemt verktøy, men å kunne vurdere om et resultat er godt nok – altså fagkunnskapen som gjør deg i stand til å se når svaret er feil.</p>
+      </section>
+            <section class="artikkel-blokk" aria-labelledby="begreper">
+        <h2 id="begreper">Viktige begreper</h2>
+        <dl class="begrepsliste">
+          <dt>Språkmodell</dt>
+          <dd>En modell trent på store tekstmengder til å forutsi sannsynlig fortsettelse av en tekst.</dd>
+          <dt>Hallusinering</dt>
+          <dd>At modellen produserer innhold som virker troverdig, men som ikke stemmer.</dd>
+          <dt>Menneske i loopen</dt>
+          <dd>At et menneske vurderer og godkjenner resultatet før det brukes til noe som betyr noe.</dd>
+        </dl>
+      </section>
+            <section class="artikkel-blokk" aria-labelledby="kilder">
+        <h2 id="kilder">Kilder</h2>
+        <ul class="kildeliste">
+          <li>Veiledning om kunstig intelligens og personvern – Datatilsynet (<a href="https://www.datatilsynet.no" target="_blank" rel="noopener noreferrer">www.datatilsynet.no</a>)</li>
+        </ul>
+      </section>
+          </div>
+          <aside class="artikkel-side">
+            
+            <div class="side-blokk">
+              <h2 class="side-tittel">Temaer</h2>
+              <ul class="topic-list"><li><a href="/temaer/teknologi-og-ai/">Teknologi &amp; AI</a></li><li><a href="/temaer/teknologi-og-ai/kunstig-intelligens/">Kunstig intelligens</a></li><li><a href="/temaer/teknologi-og-ai/fremtidens-arbeidsliv/">Fremtidens arbeidsliv</a></li></ul>
+            </div>
+            <div class="side-blokk">
+              <h2 class="side-tittel">Publisert av</h2>
+              <p><a href="/jan-sindre-heltne/">Jan Sindre Heltne</a></p>
+              <p class="side-notis">Programleder i Spørretimen og fagformidler</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </article>
+
+<section class="section">
+      <div class="container">
+        <aside class="foredrag-notis">
+          <p class="eyebrow">Foredrag</p>
+          <p>Dette temaet inngår også i <a href="/foredrag/#ai-og-fremtidens-arbeidsliv">AI og fremtidens arbeidsliv</a>, som er under utvikling.</p>
+        </aside>
+      </div>
+    </section>
+
+<section class="section section-alt">
+      <div class="container">
+        <div class="cta-banner">
+      <span class="eyebrow">Din stemme</span>
+      <h2>Vil du høre mer om dette?</h2>
+      <p>Si fra, så vet vi hva vi bør lage mer av. Temaer med stor interesse utvikles videre til lengre episoder eller foredrag.</p>
+      <div class="platform-buttons"><button type="button" class="interesse-knapp stor"
+            data-interesse-type="content"
+            data-interesse-id="hva-kunstig-intelligens-faktisk-kan"
+            data-interesse-tittel="Hva kunstig intelligens faktisk kan – og ikke kan"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Ja, lag mer om dette</span>
+          </button></div>
+    </div>
+      </div>
+    </section>
+
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+  <span class="eyebrow">Videre</span>
+  <h2>Relatert innhold</h2>
+  <div class="divider" aria-hidden="true"><span></span></div>
+  
+</div>
+        <div class="grid grid-3">
+    <article class="kort"
+      data-serie="sporretimen"
+      data-format="samtale"
+      data-tema="teknologi-og-ai"
+      data-undertemaer="kunstig-intelligens fremtidens-arbeidsliv"
+      data-status="kommer"
+      data-publisert=""
+      data-sok="kunstig intelligens – hva betyr det for jobben din? hva skjer med norske arbeidsplasser når kunstig intelligens tar over rutineoppgavene? en samtale om muligheter, uro og hva som faktisk er verdt å lære seg nå. gjest ikke annonsert teknologi &amp; ai samtale kunstig intelligens fremtidens arbeidsliv ki automatisering arbeidsliv omstilling">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-samtaler">Spørretimen</p>
+      <p class="kort-format">Samtale · Teknologi &amp; AI</p>
+        <h3 class="kort-tittel"><a href="/samtaler/kunstig-intelligens-og-jobben-din/" data-spor="related_content_click" data-spor-id="kunstig-intelligens-og-jobben-din">Kunstig intelligens – hva betyr det for jobben din?</a></h3>
+        <p class="kort-gjest">Gjest: Gjest ikke annonsert</p>
+        <p class="kort-beskrivelse">Hva skjer med norske arbeidsplasser når kunstig intelligens tar over rutineoppgavene? En samtale om muligheter, uro og hva som faktisk er verdt å lære seg nå.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><span class="badge">Kommer</span></div>
+          <button type="button" class="interesse-knapp"
+            data-interesse-type="content"
+            data-interesse-id="kunstig-intelligens-og-jobben-din"
+            data-interesse-tittel="Kunstig intelligens – hva betyr det for jobben din?"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4.5-8a2.5 2.5 0 0 1 2.4 3.2L13 9h5.6a2 2 0 0 1 1.95 2.45l-1.4 6A2 2 0 0 1 17.2 19H7"/></svg>
+            <span class="interesse-tekst">Jeg vil høre denne</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="laer-noe-nytt"
+      data-tema="laering"
+      data-undertemaer="hukommelse studieteknikk fokus"
+      data-status="publisert"
+      data-publisert="2026-08-21"
+      data-sok="slik fungerer hukommelsen hvorfor du glemmer – og hva som faktisk hjelper hukommelse er ikke et arkivskap. her er hvordan minner dannes og hentes fram, hvorfor vi glemmer så raskt, og hvilke læringsmetoder som har best støtte i forskningen. læring lær noe nytt hukommelse studieteknikk fokus hukommelse læring studieteknikk søvn">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Lær noe nytt · Læring</p>
+        <h3 class="kort-tittel"><a href="/forklart/slik-fungerer-hukommelsen/" data-spor="related_content_click" data-spor-id="slik-fungerer-hukommelsen">Slik fungerer hukommelsen</a></h3>
+        
+        <p class="kort-beskrivelse">Hukommelse er ikke et arkivskap. Her er hvordan minner dannes og hentes fram, hvorfor vi glemmer så raskt, og hvilke læringsmetoder som har best støtte i forskningen.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><time datetime="2026-08-21">21. august 2026</time></div>
+          
+        </div>
+      </div>
+    </article>
+    <article class="kort"
+      data-serie="sporretimen-forklart"
+      data-format="kort-forklart"
+      data-tema="okonomi"
+      data-undertemaer="krypto-og-blockchain investering"
+      data-status="publisert"
+      data-publisert="2026-09-11"
+      data-sok="hva er bitcoin? penger uten en bank i midten bitcoin er digitale penger uten sentral utsteder. her er hvordan det virker, hvor verdien kommer fra, og hvorfor det fortsatt diskuteres om det er en valuta eller en spekulasjonsgjenstand. økonomi kort forklart krypto &amp; blockchain investering bitcoin krypto kryptovaluta blokkjede">
+      <div class="kort-bilde"><svg class="bilde-merke" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2"/>
+        <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="currentColor">?</text>
+      </svg></div>
+      <div class="kort-kropp">
+        <p class="kort-serie merke-forklart">Spørretimen Forklart</p>
+      <p class="kort-format">Kort forklart · Økonomi</p>
+        <h3 class="kort-tittel"><a href="/forklart/hva-er-bitcoin/" data-spor="related_content_click" data-spor-id="hva-er-bitcoin">Hva er bitcoin?</a></h3>
+        
+        <p class="kort-beskrivelse">Bitcoin er digitale penger uten sentral utsteder. Her er hvordan det virker, hvor verdien kommer fra, og hvorfor det fortsatt diskuteres om det er en valuta eller en spekulasjonsgjenstand.</p>
+        <div class="kort-bunn">
+          <div class="kort-meta"><time datetime="2026-09-11">11. september 2026</time></div>
+          
+        </div>
+      </div>
+    </article>
+  </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="/assets/logo-sporretimen-gull.svg" alt="Spørretimen" width="198" height="34">
+          <p>Spørretimen utforsker mennesker, ideer og temaer det er verdt å forstå bedre. Gjennom lange samtaler og korte, kildebaserte forklaringer gjør vi kompliserte ting lettere å forstå.</p>
+        </div>
+        <div>
+          <h2 class="footer-tittel">Innhold</h2>
+          <ul>
+            <li><a href="/samtaler/">Samtaler</a></li>
+            <li><a href="/forklart/">Spørretimen Forklart</a></li>
+            <li><a href="/temaer/">Temaer</a></li>
+            <li><a href="/temaer/okonomi/">Økonomi</a></li>
+            <li><a href="/gjester/">Gjester</a></li>
+            <li><a href="/sok/">Søk</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-tittel">Om og kontakt</h2>
+          <ul>
+            <li><a href="/om/">Om Spørretimen</a></li>
+            <li><a href="/jan-sindre-heltne/">Jan Sindre Heltne</a></li>
+            <li><a href="/foredrag/">Foredrag</a></li>
+            <li><a href="/spaltene/">Spaltene</a></li>
+            <li><a href="/kontakt/">Kontakt</a></li>
+            <li><a href="/kontakt/#foreslaa-gjest">Foreslå gjest</a></li>
+            <li><a href="/samarbeid/">Annonsering og samarbeid</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-tittel">Følg og lytt</h2>
+          <ul>
+            <li><a href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer" data-spor="spotify_click">Spotify</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" data-spor="youtube_click">YouTube</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" data-spor="instagram_click">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" data-spor="tiktok_click">TikTok</a></li>
+            <li><a href="mailto:hei@sporretimen.no" data-spor="contact_click">hei@sporretimen.no</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Spørretimen. Alle rettigheter forbeholdt.</span>
+        <span><a href="/kontakt/">Kontakt</a> · <a href="/personvern/">Personvern</a> · <a href="/redaksjonelle-prinsipper/">Redaksjonelle prinsipper</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/config.js" defer></script>
+  <script src="/js/analytics.js" defer></script>
+  <script src="/js/interesse.js" defer></script>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,469 @@
+{
+  "oppdatert": "2026-09-14",
+  "antall": 21,
+  "innhold": [
+    {
+      "slug": "kunstig-intelligens-og-jobben-din",
+      "url": "/samtaler/kunstig-intelligens-og-jobben-din/",
+      "tittel": "Kunstig intelligens – hva betyr det for jobben din?",
+      "undertittel": "",
+      "beskrivelse": "Hva skjer med norske arbeidsplasser når kunstig intelligens tar over rutineoppgavene? En samtale om muligheter, uro og hva som faktisk er verdt å lære seg nå.",
+      "serie": "sporretimen",
+      "format": "samtale",
+      "hovedtema": "teknologi-og-ai",
+      "undertemaer": [
+        "kunstig-intelligens",
+        "fremtidens-arbeidsliv"
+      ],
+      "stikkord": [
+        "KI",
+        "automatisering",
+        "arbeidsliv",
+        "omstilling"
+      ],
+      "status": "kommer",
+      "publisert": null,
+      "gjest": "Gjest ikke annonsert"
+    },
+    {
+      "slug": "fra-fjelltopp-til-styrerom",
+      "url": "/samtaler/fra-fjelltopp-til-styrerom/",
+      "tittel": "Fra fjelltopp til styrerom",
+      "undertittel": "",
+      "beskrivelse": "Om å bygge selskap med samme tålmodighet som en lang fjelltur – og hvorfor de beste beslutningene sjelden tas på kontoret.",
+      "serie": "sporretimen",
+      "format": "samtale",
+      "hovedtema": "arbeidsliv-og-naeringsliv",
+      "undertemaer": [
+        "grunderskap",
+        "karriere"
+      ],
+      "stikkord": [
+        "gründer",
+        "friluftsliv",
+        "beslutninger",
+        "tålmodighet"
+      ],
+      "status": "publisert",
+      "publisert": "2026-07-08",
+      "gjest": "Gjestenavn Etternavn",
+      "varighet": "54 min"
+    },
+    {
+      "slug": "myter-om-psykisk-helse",
+      "url": "/samtaler/myter-om-psykisk-helse/",
+      "tittel": "Myter om psykisk helse – hva sier fagfolkene?",
+      "undertittel": "",
+      "beskrivelse": "En psykolog rydder opp i det vi tror vi vet om stress, søvn og terapi – og tar en runde med påstandene som lever sitt eget liv på nett.",
+      "serie": "sporretimen",
+      "format": "samtale",
+      "hovedtema": "samfunn",
+      "undertemaer": [
+        "helse"
+      ],
+      "stikkord": [
+        "psykisk helse",
+        "stress",
+        "søvn",
+        "terapi"
+      ],
+      "status": "publisert",
+      "publisert": "2026-06-24",
+      "gjest": "Gjestenavn Etternavn",
+      "varighet": "61 min"
+    },
+    {
+      "slug": "derfor-lager-vi-sporretimen",
+      "url": "/samtaler/derfor-lager-vi-sporretimen/",
+      "tittel": "Premiere: Derfor lager vi Spørretimen",
+      "undertittel": "",
+      "beskrivelse": "I den aller første episoden forteller Jan Sindre om idéen bak Spørretimen, hvorfor gode spørsmål slår gode svar – og hva du kan vente deg fremover.",
+      "serie": "sporretimen",
+      "format": "samtale",
+      "hovedtema": "samfunn",
+      "undertemaer": [],
+      "stikkord": [
+        "premiere",
+        "om podcasten"
+      ],
+      "status": "publisert",
+      "publisert": "2026-06-10",
+      "gjest": "Jan Sindre Heltne",
+      "varighet": "42 min"
+    },
+    {
+      "slug": "hva-er-inflasjon",
+      "url": "/forklart/hva-er-inflasjon/",
+      "tittel": "Hva er inflasjon?",
+      "undertittel": "Derfor blir pengene dine mindre verdt over tid",
+      "beskrivelse": "Inflasjon betyr at prisene stiger og at pengene dine kjøper mindre enn før. Her er hva som driver inflasjonen, hvordan den måles i Norge, og hva den betyr for lønn, sparing og lån.",
+      "serie": "sporretimen-forklart",
+      "format": "kort-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "makrookonomi",
+        "privatokonomi"
+      ],
+      "stikkord": [
+        "inflasjon",
+        "KPI",
+        "prisvekst",
+        "kjøpekraft",
+        "reallønn"
+      ],
+      "status": "publisert",
+      "publisert": "2026-07-29"
+    },
+    {
+      "slug": "hva-er-styringsrenten",
+      "url": "/forklart/hva-er-styringsrenten/",
+      "tittel": "Hva er styringsrenten?",
+      "undertittel": "Renta som styrer alle de andre rentene",
+      "beskrivelse": "Styringsrenten er Norges Banks viktigste verktøy. Her er hva den er, hvorfor den settes opp og ned, og hvordan den ender opp med å påvirke boliglånet ditt.",
+      "serie": "sporretimen-forklart",
+      "format": "kort-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "makrookonomi",
+        "privatokonomi"
+      ],
+      "stikkord": [
+        "styringsrente",
+        "Norges Bank",
+        "rente",
+        "boliglån"
+      ],
+      "status": "publisert",
+      "publisert": "2026-08-05"
+    },
+    {
+      "slug": "hva-er-renters-rente",
+      "url": "/forklart/hva-er-renters-rente/",
+      "tittel": "Hva er renters rente?",
+      "undertittel": "Hvorfor tid betyr mer enn avkastning",
+      "beskrivelse": "Renters rente er at avkastningen din selv begynner å gi avkastning. Her er hvordan effekten virker, hvorfor den eksploderer mot slutten – og hvordan den virker mot deg når du har dyr gjeld.",
+      "serie": "sporretimen-forklart",
+      "format": "kort-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "privatokonomi",
+        "investering"
+      ],
+      "stikkord": [
+        "renters rente",
+        "sparing",
+        "avkastning",
+        "compounding"
+      ],
+      "status": "publisert",
+      "publisert": "2026-08-12"
+    },
+    {
+      "slug": "hva-er-alternativkostnad",
+      "url": "/forklart/hva-er-alternativkostnad/",
+      "tittel": "Hva er alternativkostnad?",
+      "undertittel": "Prisen på det du ikke valgte",
+      "beskrivelse": "Alternativkostnad er verdien av det beste du ga opp for å velge noe annet. Det er kanskje det mest nyttige begrepet i hele økonomifaget – og det gjelder tid like mye som penger.",
+      "serie": "sporretimen-forklart",
+      "format": "kort-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "mikrookonomi",
+        "privatokonomi"
+      ],
+      "stikkord": [
+        "alternativkostnad",
+        "sunk cost",
+        "valg",
+        "mikroøkonomi"
+      ],
+      "status": "publisert",
+      "publisert": "2026-08-19"
+    },
+    {
+      "slug": "hva-er-ebitda",
+      "url": "/forklart/hva-er-ebitda/",
+      "tittel": "Hva er EBITDA?",
+      "undertittel": "Tallet alle bruker – og som lett kan lure deg",
+      "beskrivelse": "EBITDA viser hva driften tjener før renter, skatt og avskrivninger. Her er hva tallet faktisk måler, hvorfor det brukes så mye, og hvorfor det også kritiseres.",
+      "serie": "sporretimen-forklart",
+      "format": "kort-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "bedriftsokonomi",
+        "investering"
+      ],
+      "stikkord": [
+        "EBITDA",
+        "regnskap",
+        "nøkkeltall",
+        "verdsettelse"
+      ],
+      "status": "publisert",
+      "publisert": "2026-08-26"
+    },
+    {
+      "slug": "hva-er-yield",
+      "url": "/forklart/hva-er-yield/",
+      "tittel": "Hva er yield?",
+      "undertittel": "Avkastning målt mot det du betalte",
+      "beskrivelse": "Yield er avkastning satt i forhold til prisen. Her er hva begrepet betyr for obligasjoner, aksjeutbytte og eiendom – og hvorfor høy yield ikke uten videre er et godt tegn.",
+      "serie": "sporretimen-forklart",
+      "format": "kort-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "investering",
+        "eiendom"
+      ],
+      "stikkord": [
+        "yield",
+        "obligasjoner",
+        "utbytte",
+        "direkteavkastning"
+      ],
+      "status": "publisert",
+      "publisert": "2026-09-02"
+    },
+    {
+      "slug": "hva-er-blockchain",
+      "url": "/forklart/hva-er-blockchain/",
+      "tittel": "Hva er blockchain?",
+      "undertittel": "En protokoll for å bli enige uten en mellommann",
+      "beskrivelse": "Blockchain er en delt oversikt over transaksjoner som mange parter fører sammen, uten en sentral eier. Her er hvordan den virker, hva den løser, og hvor den ikke passer.",
+      "serie": "sporretimen-forklart",
+      "format": "kort-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "krypto-og-blockchain"
+      ],
+      "stikkord": [
+        "blockchain",
+        "blokkjede",
+        "krypto",
+        "teknologi"
+      ],
+      "status": "publisert",
+      "publisert": "2026-09-09"
+    },
+    {
+      "slug": "hva-er-bitcoin",
+      "url": "/forklart/hva-er-bitcoin/",
+      "tittel": "Hva er bitcoin?",
+      "undertittel": "Penger uten en bank i midten",
+      "beskrivelse": "Bitcoin er digitale penger uten sentral utsteder. Her er hvordan det virker, hvor verdien kommer fra, og hvorfor det fortsatt diskuteres om det er en valuta eller en spekulasjonsgjenstand.",
+      "serie": "sporretimen-forklart",
+      "format": "kort-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "krypto-og-blockchain",
+        "investering"
+      ],
+      "stikkord": [
+        "bitcoin",
+        "krypto",
+        "kryptovaluta",
+        "blokkjede"
+      ],
+      "status": "publisert",
+      "publisert": "2026-09-11"
+    },
+    {
+      "slug": "hva-kunstig-intelligens-faktisk-kan",
+      "url": "/forklart/hva-kunstig-intelligens-faktisk-kan/",
+      "tittel": "Hva kunstig intelligens faktisk kan – og ikke kan",
+      "undertittel": "En nøktern gjennomgang uten hype",
+      "beskrivelse": "Språkmodeller er blitt allemannseie på kort tid. Her er hva teknologien faktisk gjør, hvor den er nyttig, hvor den svikter, og hva det betyr for vanlige arbeidsplasser.",
+      "serie": "sporretimen-forklart",
+      "format": "laer-noe-nytt",
+      "hovedtema": "teknologi-og-ai",
+      "undertemaer": [
+        "kunstig-intelligens",
+        "fremtidens-arbeidsliv"
+      ],
+      "stikkord": [
+        "KI",
+        "AI",
+        "språkmodell",
+        "arbeidsliv"
+      ],
+      "status": "publisert",
+      "publisert": "2026-09-04"
+    },
+    {
+      "slug": "slik-fungerer-hukommelsen",
+      "url": "/forklart/slik-fungerer-hukommelsen/",
+      "tittel": "Slik fungerer hukommelsen",
+      "undertittel": "Hvorfor du glemmer – og hva som faktisk hjelper",
+      "beskrivelse": "Hukommelse er ikke et arkivskap. Her er hvordan minner dannes og hentes fram, hvorfor vi glemmer så raskt, og hvilke læringsmetoder som har best støtte i forskningen.",
+      "serie": "sporretimen-forklart",
+      "format": "laer-noe-nytt",
+      "hovedtema": "laering",
+      "undertemaer": [
+        "hukommelse",
+        "studieteknikk",
+        "fokus"
+      ],
+      "stikkord": [
+        "hukommelse",
+        "læring",
+        "studieteknikk",
+        "søvn"
+      ],
+      "status": "publisert",
+      "publisert": "2026-08-21"
+    },
+    {
+      "slug": "hvorfor-smarte-mennesker-tar-darlige-valg-med-penger",
+      "url": "/forklart/hvorfor-smarte-mennesker-tar-darlige-valg-med-penger/",
+      "tittel": "Hvorfor smarte mennesker tar dårlige valg med penger",
+      "undertittel": "The Psychology of Money forklart",
+      "beskrivelse": "Økonomi er ikke matematikk, det er oppførsel. Om flaks og risiko, renters rente som den mest undervurderte kraften i økonomi, og hvorfor «nok» er et av de vanskeligste begrepene å definere for seg selv.",
+      "serie": "sporretimen-forklart",
+      "format": "boker-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "privatokonomi",
+        "atferdsokonomi"
+      ],
+      "stikkord": [
+        "psykologi",
+        "sparing",
+        "renters rente",
+        "risiko"
+      ],
+      "status": "kommer",
+      "publisert": null
+    },
+    {
+      "slug": "hvordan-tenke-om-risiko-nar-du-investerer",
+      "url": "/forklart/hvordan-tenke-om-risiko-nar-du-investerer/",
+      "tittel": "Hvordan tenke om risiko når du investerer",
+      "undertittel": "The Intelligent Investor forklart",
+      "beskrivelse": "Forskjellen på å investere og å spekulere, og hvorfor temperament slår intelligens på børsen. Om sikkerhetsmargin og markedet som en humørsyk forretningspartner.",
+      "serie": "sporretimen-forklart",
+      "format": "boker-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "investering"
+      ],
+      "stikkord": [
+        "investering",
+        "sikkerhetsmargin",
+        "aksjer",
+        "verdi"
+      ],
+      "status": "kommer",
+      "publisert": null
+    },
+    {
+      "slug": "hva-skiller-en-eiendel-fra-en-gjeld",
+      "url": "/forklart/hva-skiller-en-eiendel-fra-en-gjeld/",
+      "tittel": "Hva skiller en eiendel fra en gjeld?",
+      "undertittel": "Rich Dad Poor Dad forklart",
+      "beskrivelse": "Om skillet mellom det som putter penger i lomma di og det som tar penger ut – og hvorfor spørsmålet om boligen er en investering, er mer omstridt enn mange tror.",
+      "serie": "sporretimen-forklart",
+      "format": "boker-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "privatokonomi",
+        "eiendom"
+      ],
+      "stikkord": [
+        "eiendeler",
+        "gjeld",
+        "bolig",
+        "privatøkonomi"
+      ],
+      "status": "kommer",
+      "publisert": null
+    },
+    {
+      "slug": "de-eldste-sparerodene-som-fortsatt-virker",
+      "url": "/forklart/de-eldste-sparerodene-som-fortsatt-virker/",
+      "tittel": "De eldste sparerådene som fortsatt virker",
+      "undertittel": "The Richest Man in Babylon forklart",
+      "beskrivelse": "«Betal deg selv først» høres banalt ut, men er kjernen i noen av de eldste sparerådene vi har. Vi tester om de holder i norsk privatøkonomi i dag.",
+      "serie": "sporretimen-forklart",
+      "format": "boker-forklart",
+      "hovedtema": "okonomi",
+      "undertemaer": [
+        "privatokonomi"
+      ],
+      "stikkord": [
+        "sparing",
+        "budsjett",
+        "buffer",
+        "gjeld"
+      ],
+      "status": "kommer",
+      "publisert": null
+    },
+    {
+      "slug": "tankefellene-som-koster-deg-penger",
+      "url": "/forklart/tankefellene-som-koster-deg-penger/",
+      "tittel": "Tankefellene som koster deg penger",
+      "undertittel": "Thinking, Fast and Slow forklart",
+      "beskrivelse": "Hjernen tar snarveier, og de koster deg penger. Om tapsaversjon, ankereffekten og overdreven selvtillit – og hvordan de styrer alt fra budrunder til lønnsforhandlinger.",
+      "serie": "sporretimen-forklart",
+      "format": "boker-forklart",
+      "hovedtema": "psykologi-og-beslutninger",
+      "undertemaer": [
+        "tankefeller",
+        "atferdsokonomi",
+        "risiko-og-usikkerhet"
+      ],
+      "stikkord": [
+        "tankefeller",
+        "tapsaversjon",
+        "ankereffekt",
+        "beslutninger"
+      ],
+      "status": "kommer",
+      "publisert": null
+    },
+    {
+      "slug": "a-sette-egne-beslutninger-i-system",
+      "url": "/forklart/a-sette-egne-beslutninger-i-system/",
+      "tittel": "Å sette egne beslutninger i system",
+      "undertittel": "Principles forklart",
+      "beskrivelse": "Hva skjer når du behandler beslutninger som et system i stedet for magefølelse? Om å lære av egne feil satt i system, radikal åpenhet og risikospredning.",
+      "serie": "sporretimen-forklart",
+      "format": "boker-forklart",
+      "hovedtema": "arbeidsliv-og-naeringsliv",
+      "undertemaer": [
+        "ledelse",
+        "investering"
+      ],
+      "stikkord": [
+        "beslutninger",
+        "ledelse",
+        "prinsipper",
+        "risiko"
+      ],
+      "status": "kommer",
+      "publisert": null
+    },
+    {
+      "slug": "hvorfor-noen-land-blir-rike-og-andre-ikke",
+      "url": "/forklart/hvorfor-noen-land-blir-rike-og-andre-ikke/",
+      "tittel": "Hvorfor noen land blir rike og andre ikke",
+      "undertittel": "Why Nations Fail forklart",
+      "beskrivelse": "Om hvorfor forskjellene mellom land er så store, og hvorfor forklaringen handler mer om institusjoner og spilleregler enn om geografi og kultur.",
+      "serie": "sporretimen-forklart",
+      "format": "boker-forklart",
+      "hovedtema": "samfunn",
+      "undertemaer": [
+        "politikk-og-styring",
+        "makrookonomi"
+      ],
+      "stikkord": [
+        "institusjoner",
+        "vekst",
+        "samfunn",
+        "makroøkonomi"
+      ],
+      "status": "kommer",
+      "publisert": null
+    }
+  ]
+}
