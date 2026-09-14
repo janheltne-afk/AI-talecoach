@@ -15,7 +15,7 @@
   # Skrur av nettleser-funksjoner siden ikke trenger
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), interest-cohort=()"
   # Begrenser hvor innhold kan lastes fra (tillater Google Fonts)
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self' https://formspree.io; frame-ancestors 'none'"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; base-uri 'self'; form-action 'self' https://formspree.io; frame-ancestors 'none'"
 
   # HSTS – slå PÅ først når HTTPS er bekreftet å virke på domenet:
   # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"

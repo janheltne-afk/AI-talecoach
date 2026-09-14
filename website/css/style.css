@@ -111,6 +111,8 @@ a:hover { color: var(--gold-bright); }
 }
 
 .site-header .container {
+  /* Toppmenyen har ni punkter og trenger mer bredde enn tekstinnholdet */
+  max-width: 1400px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -129,7 +131,7 @@ a:hover { color: var(--gold-bright); }
 .site-nav ul {
   display: flex;
   align-items: center;
-  gap: clamp(1rem, 2vw, 1.75rem);
+  gap: clamp(0.75rem, 1.5vw, 1.3rem);
   list-style: none;
   margin: 0;
   padding: 0;
@@ -137,9 +139,9 @@ a:hover { color: var(--gold-bright); }
 
 .site-nav a {
   color: var(--text-muted);
-  font-size: 0.86rem;
+  font-size: 0.8rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.055em;
   text-transform: uppercase;
   padding: 0.4rem 0;
   border-bottom: 1px solid transparent;
@@ -168,7 +170,7 @@ a:hover { color: var(--gold-bright); }
   transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
-@media (max-width: 1020px) {
+@media (max-width: 1280px) {
   .nav-toggle { display: block; }
 
   .site-nav {
@@ -457,7 +459,9 @@ a:hover { color: var(--gold-bright); }
 
 .episode-links {
   display: flex;
-  gap: 1.2rem;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem 1.2rem;
   margin-top: 1.2rem;
   padding-top: 1.1rem;
   border-top: 1px solid var(--border-soft);
@@ -471,6 +475,95 @@ a:hover { color: var(--gold-bright); }
   letter-spacing: 0.04em;
 }
 .episode-links svg { width: 1em; height: 1em; }
+
+.episode-status {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ---------- Stemmeknapp ---------- */
+
+.vote-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-left: auto;
+  padding: 0.45rem 0.95rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--gold);
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.vote-btn svg { width: 1.05em; height: 1.05em; flex-shrink: 0; }
+.vote-btn:hover {
+  border-color: var(--gold);
+  background: rgba(200, 164, 93, 0.08);
+  color: var(--gold-bright);
+}
+.vote-btn.has-voted {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #0a1310;
+}
+.vote-btn.has-voted:hover { background: var(--gold-bright); color: #0a1310; }
+.vote-btn.has-voted svg { fill: rgba(10, 19, 16, 0.15); }
+
+@media (max-width: 420px) {
+  .vote-btn { margin-left: 0; }
+}
+
+/* ---------- Bokserie (Økonomiserien) ---------- */
+
+.book-entry {
+  padding: 2.2rem 0;
+  border-bottom: 1px solid var(--border-soft);
+  scroll-margin-top: 100px;
+}
+.book-entry:last-of-type { border-bottom: none; }
+
+.book-entry > .eyebrow { margin-bottom: 0.5rem; }
+
+.book-entry h2 { margin-bottom: 0.4rem; }
+
+.book-entry .book-lead {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--gold-bright);
+  margin-bottom: 1.2rem;
+}
+
+.book-entry p { color: var(--text-muted); }
+.book-entry p strong { color: var(--text); }
+
+.book-questions {
+  list-style: none;
+  padding: 0;
+  margin: 1.4rem 0 0;
+  display: grid;
+  gap: 0.6rem;
+}
+.book-questions li {
+  position: relative;
+  padding-left: 1.6rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+.book-questions li::before {
+  content: "◆";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--gold-dim);
+  font-size: 0.7rem;
+  line-height: 1.9;
+}
 
 /* ---------- Spaltene ---------- */
 

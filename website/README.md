@@ -13,6 +13,7 @@ website/
 ├── om-podcasten.html     Om podcasten og temabredden
 ├── programlederen.html   Om Jan Sindre Heltne
 ├── episoder.html         Episodeoversikt (fylles fra js/episodes.js)
+├── okonomiserien.html    Økonomiserien – SEO-tekst om de seks bokepisodene
 ├── spaltene.html         De tre faste spaltene
 ├── gjester.html          Tidligere og kommende gjester
 ├── annonsering.html      For sponsorer og samarbeidspartnere
@@ -38,6 +39,39 @@ website/
 └── .htaccess             Sikkerhetsheadere m.m. for vanlig webhotell
 ```
 
+## Legge til episoder
+
+Alle episoder ligger i `js/episodes.js`, i lista `EPISODES`. Kopier en
+eksisterende blokk og fyll inn. Ingen HTML trenger å endres – kortene bygges
+automatisk på forsiden og på `episoder.html`.
+
+- `kommende: true` gir episoden merket «Kommer» og en stemmeknapp.
+- `nummer: null` brukes for episoder som ikke er spilt inn ennå.
+- `dato: null` betyr «dato ikke satt» – da vises ingen dato.
+- `id` må være unik. Den styrer stemmeknappen, så ikke endre den i ettertid
+  (da nullstilles stemmene folk allerede har avgitt).
+
+Når en episode er spilt inn: sett `kommende: false`, gi den et `nummer`, en
+`dato`, en `varighet` og direktelenker i `spotify`/`youtube`.
+
+## Stemmefunksjonen
+
+Kommende episoder har en «Jeg vil høre denne»-knapp. Den lagrer stemmen i
+**besøkendes egen nettleser** (localStorage), så knappen husker valget ved
+neste besøk og kan trykkes av igjen.
+
+Vil du faktisk **samle inn** stemmene, så du ser hvilke episoder folk ønsker
+seg mest, må du koble på en mottaker – siden er statisk og kan ikke telle
+stemmer selv:
+
+1. Lag et gratis skjema på [formspree.io](https://formspree.io).
+2. Lim adressen inn i `STEMME_ENDEPUNKT` i `js/main.js`.
+
+Da sendes hver stemme dit i tillegg til å lagres lokalt. Står feltet tomt
+(standard), blir stemmene liggende hos den enkelte besøkende, og du ser dem
+ikke. Merk at gratisnivået hos Formspree har en månedlig grense på antall
+innsendinger.
+
 ## Dette må du bytte ut selv
 
 1. **Lenker** – øverst i `js/main.js` (`SITE_CONFIG`): Spotify, YouTube,
@@ -54,8 +88,12 @@ website/
 6. **Nøkkeltall** – tallene («XX») på `annonsering.html`.
 7. **Skjema** – gjesteforslag-skjemaet bruker mailto. Vil du bruke Formspree
    i stedet, følg den kommenterte oppskriften i `kontakt.html`.
-8. **Favicon/delingsbilde** – genererte plassholdere i `assets/`; bytt gjerne
-   ut med versjoner basert på den ekte logoen.
+8. **Stemmene** – sett `STEMME_ENDEPUNKT` i `js/main.js` hvis du vil samle
+   inn stemmene (se avsnittet om stemmefunksjonen over).
+9. **Økonomiserien** – tekstene på `okonomiserien.html` er skrevet som utkast.
+   Les gjennom og gjør dem til dine egne før du markedsfører siden.
+10. **Favicon/delingsbilde** – genererte plassholdere i `assets/`; bytt gjerne
+    ut med versjoner basert på den ekte logoen.
 
 ## Publisering
 

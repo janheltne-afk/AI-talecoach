@@ -13,6 +13,14 @@ const SITE_CONFIG = {
   INSTAGRAM_URL: "https://www.instagram.com/", // TODO: bytt til Instagram-profilen
   TIKTOK_URL: "https://www.tiktok.com/", // TODO: bytt til TikTok-profilen
   KONTAKT_EPOST: "hei@sporretimen.no",
+
+  /* Stemmeknappene på kommende episoder lagrer alltid stemmen lokalt i
+     besøkendes egen nettleser. Vil du i tillegg SAMLE INN stemmene, så du
+     ser hvilke episoder folk ønsker seg mest, lager du et gratis skjema på
+     https://formspree.io og limer inn adressen under, f.eks.:
+     STEMME_ENDEPUNKT: "https://formspree.io/f/DIN_SKJEMA_ID"
+     Står den tom, blir stemmene kun liggende hos den enkelte besøkende. */
+  STEMME_ENDEPUNKT: "",
 };
 
 /* ---------- Plattformlenker ----------

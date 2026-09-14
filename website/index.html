@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Spørretimen – podcast med Jan Sindre Heltne</title>
-  <meta name="description" content="Spørretimen er en norsk podcast om folk, erfaringer og spørsmålene som faktisk er verdt å stille. Med programleder Jan Sindre Heltne. Hør på Spotify og YouTube.">
+  <meta name="description" content="Spørretimen er en norsk podcast om folk, erfaringer og spørsmålene som faktisk er verdt å stille. Med Jan Sindre Heltne – samtaler om arbeidsliv, økonomi, teknologi, helse og personlige historier.">
   <link rel="canonical" href="https://sporretimen.no/">
 
   <!-- Open Graph -->
@@ -35,6 +35,27 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
+
+  <!-- Strukturerte data: hjelper Google å vise podcasten riktig i søk -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastSeries",
+    "name": "Spørretimen",
+    "url": "https://sporretimen.no/",
+    "image": "https://sporretimen.no/assets/og-image.png",
+    "inLanguage": "nb-NO",
+    "description": "En norsk podcast om folk, erfaringer og spørsmålene som faktisk er verdt å stille. Samtaler om arbeidsliv, økonomi, teknologi, helse, friluftsliv og personlige historier.",
+    "author": {
+      "@type": "Person",
+      "name": "Jan Sindre Heltne"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Jan Sindre Heltne"
+    }
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#innhold">Hopp til innhold</a>
@@ -51,8 +72,9 @@
         <ul>
           <li><a href="index.html" aria-current="page">Hjem</a></li>
           <li><a href="om-podcasten.html">Om podcasten</a></li>
-          <li><a href="programlederen.html">Programlederen</a></li>
+          <li><a href="programlederen.html">Programleder</a></li>
           <li><a href="episoder.html">Episoder</a></li>
+          <li><a href="okonomiserien.html">Økonomiserien</a></li>
           <li><a href="spaltene.html">Spaltene</a></li>
           <li><a href="gjester.html">Gjester</a></li>
           <li><a href="annonsering.html">Samarbeid</a></li>
@@ -102,7 +124,7 @@
           <span class="eyebrow">Lytt nå</span>
           <h2 id="episoder-tittel">Siste og kommende episoder</h2>
           <div class="divider" aria-hidden="true"><span></span></div>
-          <p class="lead">Nye samtaler hver uke – om alt fra arbeidsliv og teknologi til friluftsliv og personlige historier.</p>
+          <p class="lead">Nye samtaler hver uke – om alt fra arbeidsliv, økonomi og teknologi til friluftsliv og personlige historier. På de kommende episodene kan du stemme fram dem du vil høre først.</p>
         </div>
         <div class="grid grid-3" id="episodeliste-forside">
           <!-- Episodekortene fylles inn fra js/episodes.js -->
@@ -113,8 +135,50 @@
       </div>
     </section>
 
+    <!-- ØKONOMISERIEN (teaser) -->
+    <section class="section" aria-labelledby="okonomi-tittel">
+      <div class="container two-col">
+        <div>
+          <span class="eyebrow">Ny serie</span>
+          <h2 id="okonomi-tittel">Økonomiserien</h2>
+          <div class="divider" aria-hidden="true"><span></span></div>
+          <p class="lead">
+            Seks kommende episoder om personlig økonomi, sparing og investering –
+            og om hvorfor vi gjør som vi gjør med penger.
+          </p>
+          <p>
+            De fleste av oss lærte aldri noe særlig om økonomi på skolen. Vi tar for
+            oss ideene som har formet hvordan folk tenker om privatøkonomi: hva som
+            skiller en eiendel fra en gjeld, hvor kraftig renters rente faktisk er
+            over tid, og hvilke tankefeller som gjør at vi kjøper dyrt og selger
+            billig.
+          </p>
+          <p>
+            Episodene er ikke spilt inn ennå – så stem på dem du vil høre først.
+          </p>
+          <p>
+            <a class="btn btn-primary" href="okonomiserien.html">Les om serien og stem</a>
+          </p>
+        </div>
+        <div>
+          <h3>Dette tar vi for oss</h3>
+          <ul class="topic-list">
+            <li>Eiendeler og gjeld</li>
+            <li>Sparing og buffer</li>
+            <li>Renters rente</li>
+            <li>Aksjer og fond</li>
+            <li>Sikkerhetsmargin</li>
+            <li>Tapsaversjon</li>
+            <li>Budrunder og forhandling</li>
+            <li>Risikospredning</li>
+            <li>Økonomisk frihet</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- KORT OM PODCASTEN -->
-    <section class="section" aria-labelledby="om-tittel">
+    <section class="section section-alt" aria-labelledby="om-tittel">
       <div class="container two-col">
         <div>
           <span class="eyebrow">Om Spørretimen</span>
@@ -153,7 +217,7 @@
     </section>
 
     <!-- SPALTENE (teaser) -->
-    <section class="section section-alt" aria-labelledby="spaltene-tittel">
+    <section class="section" aria-labelledby="spaltene-tittel">
       <div class="container">
         <div class="section-head center">
           <span class="eyebrow">Faste innslag</span>
@@ -212,8 +276,9 @@
           <h4>Sider</h4>
           <ul>
             <li><a href="om-podcasten.html">Om podcasten</a></li>
-            <li><a href="programlederen.html">Programlederen</a></li>
+            <li><a href="programlederen.html">Programleder</a></li>
             <li><a href="episoder.html">Episoder</a></li>
+            <li><a href="okonomiserien.html">Økonomiserien</a></li>
             <li><a href="spaltene.html">Spaltene</a></li>
             <li><a href="gjester.html">Gjester</a></li>
             <li><a href="annonsering.html">Annonsering og samarbeid</a></li>

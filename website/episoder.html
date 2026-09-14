@@ -51,8 +51,9 @@
         <ul>
           <li><a href="index.html">Hjem</a></li>
           <li><a href="om-podcasten.html">Om podcasten</a></li>
-          <li><a href="programlederen.html">Programlederen</a></li>
+          <li><a href="programlederen.html">Programleder</a></li>
           <li><a href="episoder.html" aria-current="page">Episoder</a></li>
+          <li><a href="okonomiserien.html">Økonomiserien</a></li>
           <li><a href="spaltene.html">Spaltene</a></li>
           <li><a href="gjester.html">Gjester</a></li>
           <li><a href="annonsering.html">Samarbeid</a></li>
@@ -74,12 +75,30 @@
 
     <section class="section">
       <div class="container">
-        <div class="grid grid-2" id="episodeliste">
-          <!-- Episodekortene fylles inn fra js/episodes.js.
-               Nye episoder legges til i js/episodes.js – ikke her. -->
-          <noscript>
-            <p>Episodelisten krever JavaScript. Du finner alle episodene på Spotify og YouTube.</p>
-          </noscript>
+        <noscript>
+          <p>Episodelisten krever JavaScript. Du finner alle episodene på Spotify og YouTube.</p>
+        </noscript>
+
+        <div class="section-head">
+          <span class="eyebrow">På vei</span>
+          <h2>Kommende episoder</h2>
+          <div class="divider" aria-hidden="true"><span></span></div>
+          <p class="lead">
+            Disse er planlagt, men ikke spilt inn ennå. Trykk «Jeg vil høre denne»
+            på dem du er mest interessert i, så vet vi hva vi bør prioritere.
+          </p>
+        </div>
+        <div class="grid grid-2" id="episodeliste-kommende">
+          <!-- Fylles inn fra js/episodes.js – nye episoder legges til der, ikke her. -->
+        </div>
+
+        <div class="section-head" style="margin-top: 4rem;">
+          <span class="eyebrow">Arkivet</span>
+          <h2>Publiserte episoder</h2>
+          <div class="divider" aria-hidden="true"><span></span></div>
+        </div>
+        <div class="grid grid-2" id="episodeliste-publisert">
+          <!-- Fylles inn fra js/episodes.js -->
         </div>
 
         <div class="cta-banner mt-3">
@@ -106,8 +125,9 @@
           <h4>Sider</h4>
           <ul>
             <li><a href="om-podcasten.html">Om podcasten</a></li>
-            <li><a href="programlederen.html">Programlederen</a></li>
+            <li><a href="programlederen.html">Programleder</a></li>
             <li><a href="episoder.html">Episoder</a></li>
+            <li><a href="okonomiserien.html">Økonomiserien</a></li>
             <li><a href="spaltene.html">Spaltene</a></li>
             <li><a href="gjester.html">Gjester</a></li>
             <li><a href="annonsering.html">Annonsering og samarbeid</a></li>
